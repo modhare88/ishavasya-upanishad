@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Īśāvāsya 15 — The Final Prayers: “हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् । तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५॥” — English and Marathi translation, word-by-word analysis and commentary. Īśāvāsya Upaniṣad Study.">
+<title>Īśāvāsya 15 — The Final Prayers</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Īśāvāsya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">&#x012a;&#x015b;&#x0101;v&#x0101;sya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">The Final Prayers</a><span>&rsaquo;</span>
+  <span class="here">Mantra 15</span>
+</div>
+<h1>Mantra 15</h1>
+<p class="meta">Adhy&#x0101;ya 4: The Final Prayers &middot; अन्तिमाः प्रार्थनाः</p>
+<p class="chandas">Chandas &middot; Aṣṭi (verified: 16 syllables per pāda — hi-ra-ṇma-ye-na pā-tre-ṇa sa-tya-syā-pi-hi-taṃ mu-kham | tat-tvaṃ pū-ṣan-na-pā-vṛ-ṇu sa-tya-dhar-mā-ya dṛṣ-ṭa-ye)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् । तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५॥</div>
+  <div class="verse-iast">hiraṇmayena pātreṇa satyasyāpihitaṁ mukham | tattvaṁ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye || 15||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">हिरण्मयेन । पात्रेण । सत्यस्य । अपिहितम् । मुखम् । तत् । त्वम् । पूषन् । अपावृणु । सत्य-धर्माय । दृष्टये ॥</div><div class="vig-iast">hiraṇmayena | pātreṇa | satyasyāpihitam | mukham | tat | tvam | pūṣan | apāvṛṇu | satya-dharmāya | dṛṣṭaye ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सत्यस्य मुखं हिरण्मयेन पात्रेण अपिहितम् (अस्ति) । तत् त्वं पूषन्, सत्यधर्माय दृष्टये, अपावृणु ॥</div><div class="vig-iast">satyasya mukhaṁ hiraṇmayena pātreṇa apihitam (asti) | tat tvaṁ pūṣan, satyadharmāya dṛṣṭaye, apāvṛṇu ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The face of truth is covered by a golden vessel. Uncover it, O Pūṣan, for the vision of him whose law is truth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सत्याचे मुख सोन्याच्या पात्राने झाकलेले आहे. हे पूषन्, सत्य हाच ज्याचा धर्म आहे त्याच्या दर्शनासाठी ते उघड.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>मानुषदैववित्तसाध्यं फलं शास्त्रलक्षणं प्रकृतिलयान्तम्; एतावती संसारगतिः । अतः परं पूर्वोक्तं ``आत्मैवाभूद्विजानतः” इति सर्वात्मभाव एव सर्वैषणासंन्यासज्ञाननिष्ठाफलम् । एवं द्विप्रकारः प्रवृत्ति-निवृत्तिलक्षणो वेदार्थोऽत्र प्रकाशितः । तत्र प्रवृत्तिलक्षणस्य वेदार्थस्य विधिप्रतिषेधलक्षणस्य कृत्स्नस्य प्रकाशने प्रवर्ग्यान्तं ब्राह्मणमप्युक्तम् । निवृत्तिलक्षणस्य वेदार्थस्य प्रकाशनेऽत ऊर्ध्वं बृहदारण्यकमुपयुक्तम् । तत्र निषेकादिश्मशानान्तं कर्म कुर्वन् जिजीविषेद्यो विद्यया सहापरब्रह्मविषयया, तदुक्तं - ``विद्यां चाविद्यां च यस्तद्वेदोभयम् सह । अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुत” इति, तत्र सोऽधिकारी केन मार्गेणामृतत्वमश्नुते इत्युच्यते - ``तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन्पुरुषः” एतदुभयं सत्यं ब्रह्मोपासीनः यथोक्तकर्मकृच्च यः, सोऽन्तकाले प्राप्ते सत्यात्मानमात्मनः प्राप्तिद्वारं याचते -</p><p>हिरण्मयेन पात्रेण हिरण्मयमिव हिरण्मयं, ज्योतिर्मयमित्येतत्, तेन पात्रेणेव अपिधानभूतेन सत्यस्य आदित्यमण्डलस्थस्य ब्रह्मणः अपिहितम् आच्छादितं मुखम् द्वारं; तत् त्वम् हे पूषन् अपावृणु अपसारय सत्यधर्माय तव सत्यस्योपासनात्सत्यं धर्मो यस्य मम सोऽहं सत्यधर्मा तस्मै मह्यम्; अथवा, यथाभूतस्य धर्मस्यानुष्ठात्रे, दृष्टये तव सत्यात्मन उपलब्धये ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The fruit — to be accomplished by means of human and divine wealth (that is, by ritual action and by meditative worship), and defined by scripture — extends up to dissolution into prakṛti (prakṛtilaya). That is the full extent of the course of saṁsāra.</p><p>Beyond this lies what was taught earlier — &#x27;ātmaivābhūd vijānataḥ,&#x27; &#x27;for the knower of truth, all beings have become the Self itself&#x27;: the state of being the Self of all (sarvātmabhāva) alone is the fruit of steadfastness in knowledge (jñāna-niṣṭhā) together with the renunciation of all cravings (sarvaiṣaṇā-saṁnyāsa).</p><p>Thus the meaning of the Veda, of two kinds — characterized by engagement in action (pravṛtti) and by withdrawal from action (nivṛtti) — has been revealed here. Of these, for the complete revelation of the action-oriented meaning of the Veda — which consists of injunctions and prohibitions (vidhi-pratiṣedha) — the Brāhmaṇa portion (the ritualistic Brāhmaṇa texts), ending with the Pravargya, has also been declared (as serving it). For the revelation of the withdrawal-oriented meaning of the Veda, the Bṛhadāraṇyaka (Upaniṣad) that follows is employed.</p><p>There, the qualified person (adhikārī) is one who would live out his life performing the rites from conception (niṣeka) to the cremation ground (śmaśāna), together with the knowledge (vidyā) directed to the lower Brahman (aparabrahma) — as has been said: &#x27;He who knows both knowledge (vidyā) and ignorance (avidyā, i.e. ritual action) together — crossing death by ignorance, he attains immortality by knowledge&#x27; (mantra 11). By what path, then, does that qualified person attain immortality? This is now told: &#x27;That which is the truth (satyam) — yonder sun (āditya), the person in this solar disc (maṇḍala), and the person in the right eye&#x27; (Bṛhadāraṇyaka 5.5.2). He who meditates on both of these as the true Brahman (satyam brahma), and who also performs the rites as prescribed — he, when the final hour (antakāla, the time of death) has arrived, prays to the truth-Self (satyātman) for the door to the attainment of the Self:</p><p>&#x27;Hiraṇmayena pātreṇa&#x27; — &#x27;hiraṇmaya&#x27; means &#x27;like gold&#x27; (hiraṇmayam iva hiraṇmayam), that is, made of light (jyotirmayam); with that vessel-like covering (pātreṇa iva apidhānabhūtena). &#x27;Satyasya&#x27; — of the truth, that is, of Brahman dwelling in the solar disc (ādityamaṇḍalasthasya brahmaṇaḥ). &#x27;Apihitam mukham&#x27; — the face (mukham), that is, the door (dvāram), is covered, concealed (ācchāditam). &#x27;Tat tvaṁ he pūṣan apāvṛṇu&#x27; — that, O Pūṣan (the nourisher, the Sun), do uncover — remove (apasāraya)! &#x27;Satyadharmāya&#x27; — for me, whose dharma is truth: &#x27;through the worship of you as the truth (tava satyasyopāsanāt), truth has become the dharma of me — I am satyadharmā; for me&#x27; (tasmai mahyam). Or alternatively (athavā): for the performer of dharma as it truly is (yathābhūtasya dharmasya anuṣṭhātṛ). &#x27;Dṛṣṭaye&#x27; — for the seeing, that is, for the perception (upalabdhi) of you, the truth-Self (satyātman).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मानवी आणि दैवी वित्ताने (म्हणजे कर्मकांडाने व उपासनेने) साध्य होणारे, शास्त्राने लक्षणित केलेले फल प्रकृतिलयापर्यंत (प्रकृतीत विलीन होण्यापर्यंत) जाते; एवढीच संसाराची गती आहे.</p><p>यापुढे पूर्वी सांगितलेले — &#x27;आत्मैवाभूद्विजानतः&#x27;, &#x27;सत्य जाणणाऱ्यासाठी सर्व भूतमात्र आत्माच झाली आहेत&#x27; — हाच सर्वात्मभाव, सर्व एषणांचा संन्यास करून ज्ञानात निष्ठा ठेवण्याचे फल आहे.</p><p>अशा प्रकारे प्रवृत्तिलक्षण (कर्मात प्रवृत्त करणारा) आणि निवृत्तिलक्षण (कर्मापासून निवृत्त करणारा) अशा दोन प्रकारचा वेदार्थ येथे प्रकट केला आहे. त्यापैकी प्रवृत्तिलक्षण वेदार्थाचे — जो विधि आणि प्रतिषेध (आज्ञा व निषेध) यांनी युक्त आहे — संपूर्ण प्रकाशनासाठी प्रवर्ग्यापर्यंतचे ब्राह्मणग्रंथही (त्याच्या सेवेसाठी) सांगितले गेले आहेत. निवृत्तिलक्षण वेदार्थाच्या प्रकाशनासाठी यानंतरचे बृहदारण्यक (उपनिषद्) उपयुक्त (वापरले) आहे.</p><p>तेथे अधिकारी तो आहे जो निषेकापासून (गर्भाधानापासून) श्मशानापर्यंत कर्मे करीत जगण्याची इच्छा करतो, तसेच अपरब्रह्मविषयक विद्येसह — जसे म्हटले आहे : &#x27;जो विद्या (ज्ञान/उपासना) आणि अविद्या (कर्म) या दोन्हींना एकत्र जाणतो, तो अविद्येने मृत्यू तरून विद्येने अमृतत्व प्राप्त करतो&#x27; (मंत्र 11). तर तो अधिकारी कोणत्या मार्गाने अमृतत्व प्राप्त करतो? हे आता सांगितले जाते : &#x27;जे सत्य आहे — तो आदित्य (सूर्य), या (सूर्य)मंडलातील पुरुष, आणि उजव्या डोळ्यातील पुरुष&#x27; (बृहदारण्यक 5.5.2). या दोन्हींची सत्य ब्रह्म म्हणून उपासना करणारा, आणि सांगितल्याप्रमाणे कर्मे करणारा जो — तो, अंतकाल (मृत्यूसमय) प्राप्त झाल्यावर, आत्मप्राप्तीचे द्वार (मागण्यासाठी) सत्यात्म्याची याचना करतो :</p><p>&#x27;हिरण्मयेन पात्रेण&#x27; — &#x27;हिरण्मय&#x27; म्हणजे &#x27;सुवर्णासारखे&#x27; (हिरण्मयमिव हिरण्मयम्), म्हणजे ज्योतिर्मय (तेजोमय); अशा पात्रासारख्या आच्छादनाने (पात्रेणेव अपिधानभूतेन). &#x27;सत्यस्य&#x27; — सत्याचे, म्हणजे आदित्यमंडलात वसणाऱ्या ब्रह्माचे. &#x27;अपिहितं मुखम्&#x27; — मुख, म्हणजे द्वार, आच्छादित (झाकलेले) आहे. &#x27;तत् त्वं हे पूषन् अपावृणु&#x27; — ते, हे पूषन् (पोषण करणाऱ्या सूर्या), उघड कर — दूर कर! &#x27;सत्यधर्माय&#x27; — सत्य हाच धर्म ज्याचा आहे अशा माझ्यासाठी : &#x27;तुझ्या सत्यरूपाची उपासना केल्यामुळे (तव सत्यस्योपासनात्) सत्य हाच माझा धर्म झाला आहे — मी सत्यधर्मा आहे; माझ्यासाठी&#x27; (तस्मै मह्यम्). अथवा (दुसरा अर्थ) : यथाभूत (जसा आहे तसा) धर्म आचरणाऱ्यासाठी. &#x27;दृष्टये&#x27; — दर्शनासाठी, म्हणजे तुझ्या सत्यात्मरूपाच्या उपलब्धीसाठी (प्रत्यक्ष ज्ञानासाठी).</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिरण्मय</span>
+    <span class="word-iast">hiraṇmaya</span>
+  </div>
+  <div><span class="word-grammar">adj., n. instr. sg.</span></div>
+  <div class="word-form">In this verse: हिरण्मयेन</div>
+  <p class="word-meaning lang-en">golden, made of gold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोन्याचे, हिरण्मय</p>
+  <div class="word-usage">
+    <div class="deva">हिरण्मयेन पात्रेण जलं पिबति।</div>
+    <div class="usage-iast">hiraṇmayena pātreṇa jalaṁ pibati।</div>
+    <div class="usage-meaning lang-en">He drinks water from a golden vessel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सोन्याच्या पात्राने पाणी पितो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पात्र</span>
+    <span class="word-iast">pātra</span>
+  </div>
+  <div><span class="word-grammar">n. noun, instr. sg.</span></div>
+  <div class="word-form">In this verse: पात्रेण</div>
+  <p class="word-meaning lang-en">vessel, bowl</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पात्र</p>
+  <div class="word-usage">
+    <div class="deva">पात्रेण अन्नं दीयते।</div>
+    <div class="usage-iast">pātreṇa annaṁ dīyate।</div>
+    <div class="usage-meaning lang-en">Food is given in a vessel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पात्रात अन्न दिले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar">n. noun, gen. sg.</span></div>
+  <div class="word-form">In this verse: सत्यस्य</div>
+  <p class="word-meaning lang-en">of truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचे</p>
+  <div class="word-usage">
+    <div class="deva">सत्यस्य जयः भवति।</div>
+    <div class="usage-iast">satyasya jayaḥ bhavati।</div>
+    <div class="usage-meaning lang-en">Truth triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचा जय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपिहित</span>
+    <span class="word-iast">apihita</span>
+  </div>
+  <div><span class="word-grammar">past participle (from अपि-√धा &#x27;cover&#x27;), n. nom. sg.</span></div>
+  <div class="word-form">In this verse: अपिहितम्</div>
+  <p class="word-meaning lang-en">covered, concealed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाकलेले</p>
+  <div class="word-usage">
+    <div class="deva">मेघैः सूर्यः अपिहितः।</div>
+    <div class="usage-iast">meghaiḥ sūryaḥ apihitaḥ।</div>
+    <div class="usage-meaning lang-en">The sun is covered by clouds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य ढगांनी झाकलेला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुख</span>
+    <span class="word-iast">mukha</span>
+  </div>
+  <div><span class="word-grammar">n. noun, nom. sg.</span></div>
+  <div class="word-form">In this verse: मुखम्</div>
+  <p class="word-meaning lang-en">face, mouth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख</p>
+  <div class="word-usage">
+    <div class="deva">मुखं प्रसन्नम् अस्ति।</div>
+    <div class="usage-iast">mukhaṁ prasannam asti।</div>
+    <div class="usage-meaning lang-en">The face is cheerful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख प्रसन्न आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pron., n. acc. sg.</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">it, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम् अस्ति।</div>
+    <div class="usage-iast">tat satyam asti।</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वद्</span>
+    <span class="word-iast">tvad</span>
+  </div>
+  <div><span class="word-grammar">pron., nom. sg.</span></div>
+  <div class="word-form">In this verse: त्वम्</div>
+  <p class="word-meaning lang-en">thou, you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं मम मित्रम् असि।</div>
+    <div class="usage-iast">tvaṁ mama mitram asi।</div>
+    <div class="usage-meaning lang-en">You are my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू माझा मित्र आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूषन्</span>
+    <span class="word-iast">pūṣan</span>
+  </div>
+  <div><span class="word-grammar">m. noun, voc. sg.</span></div>
+  <div class="word-form">In this verse: पूषन्</div>
+  <p class="word-meaning lang-en">O Pūṣan (the nourishing sun)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पूषन् (पोषक सूर्य)</p>
+  <div class="word-usage">
+    <div class="deva">पूषन् नः पन्थानं दर्शय।</div>
+    <div class="usage-iast">pūṣan naḥ panthānaṁ darśaya।</div>
+    <div class="usage-meaning lang-en">O Pūṣan, show us the path.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पूषन्, आम्हाला मार्ग दाखव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपावृणु</span>
+    <span class="word-iast">apāvṛṇu</span>
+  </div>
+  <div><span class="word-grammar">verb (from अप-आ-√वृ &#x27;uncover&#x27;), imperative 2nd sg.</span></div>
+  <div class="word-form">In this verse: अपावृणु</div>
+  <p class="word-meaning lang-en">uncover!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उघड!</p>
+  <div class="word-usage">
+    <div class="deva">मुखम् अपावृणु।</div>
+    <div class="usage-iast">mukham apāvṛṇu।</div>
+    <div class="usage-meaning lang-en">Uncover the face.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख उघड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यधर्म</span>
+    <span class="word-iast">satyadharma</span>
+  </div>
+  <div><span class="word-grammar">m. noun (compound: सत्य + धर्म &#x27;whose law is truth&#x27;), dat. sg.</span></div>
+  <div class="word-form">In this verse: सत्य-धर्माय</div>
+  <p class="word-meaning lang-en">for him whose law is truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य हाच ज्याचा धर्म आहे त्याच्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">सत्यधर्माय नमः।</div>
+    <div class="usage-iast">satyadharmāya namaḥ।</div>
+    <div class="usage-meaning lang-en">Homage to him whose law is truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य हाच ज्याचा धर्म आहे त्याला नमस्कार.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्टि</span>
+    <span class="word-iast">dṛṣṭi</span>
+  </div>
+  <div><span class="word-grammar">f. noun (from √दृश् &#x27;see&#x27;), dat. sg.</span></div>
+  <div class="word-form">In this verse: दृष्टये</div>
+  <p class="word-meaning lang-en">for vision, for the sake of seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दर्शनासाठी</p>
+  <div class="word-usage">
+    <div class="deva">दृष्टये नेत्रे आवश्यकौ।</div>
+    <div class="usage-iast">dṛṣṭaye netre āvaśyakau।</div>
+    <div class="usage-meaning lang-en">Eyes are needed for vision.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दर्शनासाठी डोळे आवश्यक आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धर्म</span>
+    <span class="word-iast">dharmāya</span>
+  </div>
+  <div><span class="word-grammar">m. noun, dat. sg.</span></div>
+  <div class="word-form">In this verse: धर्माय</div>
+  <p class="word-meaning lang-en">for duty, for righteousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मासाठी, कर्तव्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">राजा धर्माय राज्यं पालयति।</div>
+    <div class="usage-iast">rājā dharmāya rājyaṁ pālayati।</div>
+    <div class="usage-meaning lang-en">The king protects the kingdom for the sake of righteousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा धर्मासाठी राज्याचे रक्षण करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upanishad turns from doctrine to prayer: truth has a face, but it is veiled — by a vessel of gold, luminous and therefore blinding. Śaṅkara&#x27;s esoteric reading: the veil is nāmarūpa itself, shining with borrowed light. The seeker does not tear the veil; he asks Pūṣan, the nourishing sun within, to uncover it — grace, not force, removes the covering. And the prayer is conditional in the deepest sense: satyadharmāya dṛṣṭaye — vision is granted to the one whose very law (dharma) is truth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद सिद्धांतावरून प्रार्थनेकडे वळते: सत्याला मुख आहे, पण ते झाकलेले आहे — सोन्याच्या पात्राने, तेजस्वी आणि म्हणूनच डोळे दिपवणारे. शंकराचार्यांचे गूढ वाचन: पडदा म्हणजे नामरूपच, उसने घेतलेल्या प्रकाशाने झळकणारे. साधक पडदा फाडत नाही; तो आतील पोषक सूर्य पूषन् याला तो उघडायला सांगतो — आवरण कृपेने दूर होते, बळाने नव्हे. आणि प्रार्थना खोल अर्थाने सशर्त आहे: सत्यधर्माय दृष्टये — दर्शन त्यालाच मिळते ज्याचा धर्मच सत्य आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swami Paramarthananda</div><div class="lang-en"><div class="trans-label">English</div><p>The mantra belongs to the upāsaka of saguṇa-brahman, not to the jñānī. Śaṅkara&#x27;s introduction fixes the adhikārī with unusual precision: one who has combined lifelong karma — from niṣeka to śmaśāna — with aparabrahma-vidyā, the meditation on Brahman in the solar disc and in the right eye (Bṛhadāraṇyaka 5.5.2), and who now faces antakāla. Such a person seeks krama-mukti, gradual liberation through the solar path, and so he prays to Pūṣan — the very deity he has worshipped — to remove the one remaining obstacle. That obstacle is remarkable: hiraṇmayena pātreṇa, a lid of gold, glossed by Śaṅkara as jyotirmayam, made of light — the effulgence of the Sun itself, which blinds rather than reveals. The prayer is conditional and personal: satyadharmāya — &#x27;for me, in whom truth has become dharma through worship of you as truth&#x27; — for Īśvara&#x27;s grace flows to the prepared vessel, the one who has lived what he worshipped. Thus the mantra teaches the final step of upāsanā: at the end, the meditator does not demand; he surrenders, and asks that the last veil — the splendour of the object meditated upon — be lifted.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा मंत्र सगुणब्रह्माच्या उपासकाचा आहे, ज्ञान्याचा नाही. शंकराचार्यांची प्रस्तावना अधिकाऱ्याचे असामान्य अचूक वर्णन करते : ज्याने निषेकापासून श्मशानापर्यंत आयुष्यभरची कर्मे अपरब्रह्मविद्येसह जोडली आहेत — सूर्यमंडलातील व उजव्या डोळ्यातील ब्रह्माचे ध्यान (बृहदारण्यक 5.5.2) — आणि जो आता अंतकालासमोर उभा आहे. अशी व्यक्ती क्रममुक्ती इच्छिते — सौरमार्गाने क्रमशः मोक्ष — म्हणून तो पूषाला — ज्या देवतेची त्याने उपासना केली तिलाच — शेवटचा एक अडथळा दूर करण्याची प्रार्थना करतो. तो अडथळा विलक्षण आहे : हिरण्मयेन पात्रेण, सोन्याचे झाकण, ज्याला शंकराचार्य &#x27;ज्योतिर्मयम्&#x27;, तेजोमय म्हणतात — सूर्याचेच तेज, जे प्रकट करण्याऐवजी डोळे दिपवते. ही प्रार्थना सशर्त आणि वैयक्तिक आहे : सत्यधर्माय — &#x27;माझ्यासाठी, ज्याच्यात तुझ्या सत्यरूपाच्या उपासनेने सत्य हाच धर्म झाला आहे&#x27; — कारण ईश्वराची कृपा तयार पात्राकडेच वाहते, ज्याने जे पूजले तेच जगले त्याच्याकडे. अशा प्रकारे मंत्र उपासनेची शेवटची पायरी शिकवतो : शेवटी ध्यानी मागणी करत नाही; तो शरण जातो, आणि शेवटचा पडदा — ध्येयवस्तूचेच तेज — उचलला जावा अशी याचना करतो.</p></div></div><div class="commentary"><div class="src">Swami Chinmayananda</div><div class="lang-en"><div class="trans-label">English</div><p>The face of Truth is not hidden in darkness — it is hidden by light. The sun we worship daily as the source of all life and light is itself the golden lid: its very brilliance dazzles the eye and prevents us from seeing what stands behind it. This is the subtlest of all veils — not the tamas of ignorance, not the rajas of agitation, but the sattvic splendour of our own highest conception of God. The rishi, standing at the threshold of death, does not curse the veil; he prays to Pūṣan, the nourisher, the friend he has served all his life, to lift it with his own hand. And he prays not as a stranger but as satyadharmā — one whose very dharma, whose conduct and character, has become truth through a lifetime of worshipping truth. The lesson for us: make truth your dharma now, in thought, word and deed, and when your own final hour comes, the golden lid will be lifted from within.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सत्याचे मुख अंधारात लपलेले नाही — ते प्रकाशाने लपलेले आहे. जीवन आणि प्रकाशाचा स्रोत म्हणून आपण रोज ज्याची पूजा करतो तो सूर्यच सुवर्णझाकण आहे : त्याचेच तेज डोळे दिपवते आणि त्यामागे जे उभे आहे ते पाहण्यापासून आपल्याला रोखते. हा सर्वांत सूक्ष्म पडदा आहे — अज्ञानाचे तम नव्हे, चंचलतेचे रज नव्हे, तर ईश्वराविषयीच्या आपल्या स्वतःच्या उच्चतम कल्पनेचे सात्त्विक तेज. मृत्यूच्या उंबरठ्यावर उभा असलेला ऋषी पडद्याला शाप देत नाही; तो पूषाला — पोषण करणाऱ्याला, आयुष्यभर ज्याची त्याने सेवा केली त्या मित्राला — ते त्याच्याच हाताने उचलण्याची प्रार्थना करतो. आणि तो परक्यासारखी नव्हे, तर सत्यधर्मा म्हणून प्रार्थना करतो — ज्याचा धर्मच, ज्याचे आचरण आणि चारित्र्यच, सत्याच्या आयुष्यभरच्या उपासनेने सत्य झाले आहे. आपल्यासाठी धडा : आत्ताच सत्याला आपला धर्म बनवा — विचार, वाणी आणि कृतीत — आणि जेव्हा तुमची स्वतःची शेवटची वेळ येईल, तेव्हा सुवर्णझाकण आतूनच उचलले जाईल.</p></div></div><div class="commentary"><div class="src">Ānandagiri&#x27;s Ṭīkā</div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri&#x27;s gloss anchors the mantra in the adhikāri-vicāra of the introduction: the prayer is not universal but belongs to the karma-sahita-upāsaka described in mantra 11, who now approaches the time of departure. On &#x27;hiraṇmayam iva hiraṇmayam, jyotirmayam&#x27; he notes that the qualifier &#x27;iva&#x27; (like) is deliberate — the covering is not a physical golden vessel but the luminous form of the ādityamaṇḍala itself, which, though the object of worship, functions as an apidhāna, a lid, hiding the satya that dwells within it. &#x27;Mukham&#x27; is read strictly as &#x27;dvāram&#x27;: the face is the doorway, and what is sought is not a vision of the solar disc but passage through it to the satyātman beyond. On &#x27;satyadharmāya&#x27; he preserves both readings of the bhāṣya — the primary one, where through upāsanā of the Lord as satya, satya itself has become the worshipper&#x27;s dharma, and the alternative, the performer of dharma yathābhūtam, as it truly is — both converging on the same fitness: the door opens for the one whose life has been shaped by truth. The ṭīkā thus closes the arc opened in the interstitial: the fruit of the combined path is not another saṁsāric attainment but the prayed-for opening of the door to the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरींची टीका या मंत्राला प्रस्तावनेतील अधिकाऱ्याच्या विचारात घट्ट बसवते : ही प्रार्थना सर्वांसाठी नसून मंत्र 11 मध्ये वर्णिलेल्या कर्मसहित उपासकाची आहे, जो आता प्रयाणकाळाजवळ आला आहे. &#x27;हिरण्मयमिव हिरण्मयम्, ज्योतिर्मयम्&#x27; यावर ते नोंदवतात की &#x27;इव&#x27; (सारखे) हे विशेषण हेतुपुरस्सर आहे — आवरण हे प्रत्यक्ष सोन्याचे भांडे नसून आदित्यमंडलाचेच तेजोमय रूप आहे, जे उपास्य असूनही अपिधान, झाकण म्हणून कार्य करते, त्यात वसणारे सत्य लपवते. &#x27;मुखम्&#x27; याचा काटेकोर अर्थ &#x27;द्वारम्&#x27; घेतला आहे : मुख हेच द्वार आहे, आणि जे मागितले आहे ते सूर्यमंडलाचे दर्शन नव्हे, तर त्यातून पलीकडच्या सत्यात्म्याकडे जाणारा मार्ग आहे. &#x27;सत्यधर्माय&#x27; यावर ते भाष्यातील दोन्ही अर्थ जपतात — मुख्य अर्थ, ज्यात भगवंताची सत्यरूपाने उपासना केल्यामुळे सत्य हाच उपासकाचा धर्म झाला आहे, आणि पर्यायी अर्थ, यथाभूत (जसा आहे तसा) धर्म आचरणारा — दोन्ही एकाच योग्यतेवर येऊन मिळतात : ज्याचे जीवन सत्याने घडवले आहे त्याच्यासाठी द्वार उघडते. अशा प्रकारे टीका प्रस्तावनेत उघडलेल्या वळणाचा शेवट करते : संयुक्त मार्गाचे फल आणखी एखादी सांसारिक प्राप्ती नसून, आत्म्याच्या द्वाराचे प्रार्थिलेले उघडणे हेच आहे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo reads the golden disc as the luminous mind itself — the vijnana that both reveals and conceals. Truth&#x27;s face is covered not by darkness but by a blaze of gold: our highest mental light becomes the lid. The prayer is therefore not for more light but for the lid to be lifted, &#x27;that I may see&#x27; — satya-dharmāya dṛṣṭaye.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद सुवर्णपात्राला तेजस्वी मन म्हणूनच वाचतात — ते विज्ञान जे प्रकटही करते आणि लपवतेही. सत्याचा चेहरा अंधाराने नव्हे तर सोनेरी झळाळीने झाकला आहे: आपला सर्वोच्च मानसिक प्रकाशच झाकण बनतो. म्हणून प्रार्थना अधिक प्रकाशासाठी नव्हे तर झाकण उघडण्यासाठी आहे — &#x27;सत्यधर्माच्या दर्शनासाठी&#x27;.</p></div></div>
+<div class="recnote"><b>Textual note.</b> पात्रेण is the standard spelling; some prints show पात्रेन (misprint). पूषन्नपावृणु (from √वृ, &#x27;uncover&#x27;) is the Śaṅkara-bhāṣya reading.</div>
+
+<div class="pagenav"><a href="../adhyaya-03/verse-14.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 14</div></a><a class="next" href="verse-16.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 16</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Īśāvāsya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ईशावास्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'isha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

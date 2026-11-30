@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Īśāvāsya 6 — The Nature of the Self: “यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६॥” — English and Marathi translation, word-by-word analysis and commentary. Īśāvāsya Upaniṣad Study.">
+<title>Īśāvāsya 6 — The Nature of the Self</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Īśāvāsya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">&#x012a;&#x015b;&#x0101;v&#x0101;sya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">The Nature of the Self</a><span>&rsaquo;</span>
+  <span class="here">Mantra 6</span>
+</div>
+<h1>Mantra 6</h1>
+<p class="meta">Adhy&#x0101;ya 2: The Nature of the Self &middot; आत्मस्वरूपम्</p>
+<p class="chandas">Chandas &middot; Anuṣṭubh (verified: four pādas of 8 syllables each — ya-stu sar-vā-ṇi bhū-tā-ni | āt-man-ye-vā-nu-pa-śya-ti || sar-va-bhū-te-ṣu cāt-mā-naṃ | ta-to na vi-ju-gup-sa-te)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६॥</div>
+  <div class="verse-iast">yastu sarvāṇi bhūtānyātmanyevānupaśyati | sarvabhūteṣu cātmānaṁ tato na vijugupsate || 6||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यः । तु । सर्वाणि । भूतानि । आत्मनि । एव । अनुपश्यति । सर्व-भूतेषु । च । आत्मानम् । ततः । न । विजुगुप्सते ॥</div><div class="vig-iast">yaḥ | tu | sarvāṇi | bhūtāni | ātmani | eva | anupaśyati | sarva-bhūteṣu | ca | ātmānam | tataḥ | na | vijugupsate ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यः तु सर्वाणि भूतानि आत्मनि एव अनुपश्यति, सर्वभूतेषु च आत्मानम्, ततः न विजुगुप्सते ॥</div><div class="vig-iast">yaḥ tu sarvāṇi bhūtāni ātmani eva anupaśyati, sarvabhūteṣu ca ātmānam, tataḥ na vijugupsate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>But he who sees all beings in the Self alone, and the Self in all beings — thence (therefore) he feels no revulsion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण जो सर्व भूतांना आत्म्यातच पाहतो, आणि सर्व भूतांत आत्म्याला (पाहतो) — त्यामुळे त्याला किळस (तिरस्कार) वाटत नाही.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>यस्तु परिव्राट् मुमुक्षुः सर्वाणि भूतानि अव्यक्तादीनि स्थावरान्तानि आत्मन्येव अनुपश्यति, आत्मव्यतिरिक्तानि न पश्यति इत्यर्थः । सर्वभूतेषु तेष्वेव च आत्मानं तेषामपि भूतानां स्वमात्मानमात्मत्वेन - यथास्य देहस्य कार्यकरणसङ्घातस्य आत्मा अहं सर्वप्रत्ययसाक्षिभूतश्चेतयिता केवलो निर्गुणोऽनेनैव स्वरूपेणाव्यक्तादीनां स्थावरान्तानामहमेवात्मेति सर्वभूतेषु चात्मानं निर्विशेषं यस्त्वनुपश्यति, सः ततः तस्मादेव दर्शनात् न विजुगुप्सते विजुगुप्सां घृणां न करोति । प्राप्तस्यैवानुवादोऽयम् । सर्वा हि घृणा आत्मनोऽन्यद्दुष्टं पश्यतो भवत्यि; आत्मानमेवात्यन्तविशुद्धं निरन्तरं पश्यतो न घृणानिमित्तमर्थान्तरमस्तीति प्राप्तमेव - ततो न विजुगुप्सत इति ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>But he who — the renouncer (parivrāṭ), the seeker of liberation (mumukṣu) — sees all beings, from the unmanifest (avyakta) down to the immobile, in the Self alone — that is, does not see them as apart from the Self — that is the meaning. And who sees the Self in those very beings — sees his own Self in them, inasmuch as it is the Self of those beings too — as in: &#x27;Just as I am the Self of this body, the aggregate of effects and instruments, the witness of all cognitions, the conscious principle, alone, attributeless — in this very form I am the Self of all, from the unmanifest down to the immobile&#x27; — who thus sees the Self in all beings without distinction (nirviśeṣa); he, from that very vision, does not despise — he shows no contempt, no hatred (ghṛṇā). This is only a restatement (anuvāda) of what has already been established. For all hatred arises in one who sees something faulty apart from the Self; for one who sees only the Self — utterly pure, without interval — there is no other object that could serve as the cause of hatred; thus &#x27;therefore he does not despise&#x27; is already established.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण जो — परिव्राट्, मुमुक्षु — अव्यक्तापासून स्थावरापर्यंत सर्व भूतांना आत्म्यातच पाहतो — म्हणजे त्यांना आत्म्याहून वेगळी पाहत नाही — असा अर्थ आहे. आणि जो त्या सर्व भूतांत आत्म्याला पाहतो — त्यांचाही आत्मा असल्यानेच त्यांच्यात स्वतःचा आत्मा पाहतो — जसे: &#x27;जसा मी ह्या देहाचा — कार्यकारणसंघाताचा — आत्मा आहे, सर्व प्रत्ययांचा साक्षी, चेतयिता, केवळ, निर्गुण — त्याच स्वरूपाने अव्यक्तापासून स्थावरापर्यंत सर्वांचा आत्मा मीच आहे&#x27; — अशा प्रकारे जो सर्व भूतांत आत्म्याला निर्विशेष पाहतो; तो त्याच दर्शनामुळे विजुगुप्सा करत नाही — घृणा, तिरस्कार करत नाही. हे आधीच सिद्ध झालेल्याचे केवळ अनुवादन (पुनरुक्ती) आहे. कारण सर्व घृणा ही आत्म्याहून वेगळे काही दोषयुक्त पाहणाऱ्यातच उत्पन्न होते; जो केवळ आत्म्यालाच — अत्यंत विशुद्ध, निरंतर — पाहतो त्याच्यासाठी घृणेचे निमित्त होईल असा दुसरा पदार्थच नाही; म्हणून &#x27;त्यामुळे तो तिरस्कार करत नाही&#x27; हे आधीच सिद्ध आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pron., m. nom. sg.</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः पठति सः जानाति।</div>
+    <div class="usage-iast">yaḥ paṭhati saḥ jānāti।</div>
+    <div class="usage-meaning lang-en">He who studies, knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो अभ्यास करतो तो जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indec.</span></div>
+  <div class="word-form">In this verse: तु</div>
+  <p class="word-meaning lang-en">but, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर</p>
+  <div class="word-usage">
+    <div class="deva">सः तु न आगच्छति।</div>
+    <div class="usage-iast">saḥ tu na āgacchati।</div>
+    <div class="usage-meaning lang-en">But he does not come.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण तो येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adj., n. acc. pl.</span></div>
+  <div class="word-form">In this verse: सर्वाणि</div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वाणि भूतानि सुखिनः सन्तु।</div>
+    <div class="usage-iast">sarvāṇi bhūtāni sukhinaḥ santu।</div>
+    <div class="usage-meaning lang-en">May all beings be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राणी सुखी होवोत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">n. noun (past participle of √भू &#x27;be&#x27;), acc. pl.</span></div>
+  <div class="word-form">In this verse: भूतानि</div>
+  <p class="word-meaning lang-en">beings, creatures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूते, प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">भूतानि परस्परं रक्षन्तु।</div>
+    <div class="usage-iast">bhūtāni parasparaṁ rakṣantu।</div>
+    <div class="usage-meaning lang-en">May beings protect one another.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण्यांनी एकमेकांचे रक्षण करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">m. noun, loc. sg.</span></div>
+  <div class="word-form">In this verse: आत्मनि</div>
+  <p class="word-meaning lang-en">in the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि तिष्ठ।</div>
+    <div class="usage-iast">ātmani tiṣṭha।</div>
+    <div class="usage-meaning lang-en">Abide in the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात स्थिर राहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indec. emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">alone, only, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, एवढेच</p>
+  <div class="word-usage">
+    <div class="deva">सत्यम् एव जयते।</div>
+    <div class="usage-iast">satyam eva jayate।</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच जय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुपश्यति</span>
+    <span class="word-iast">anupaśyati</span>
+  </div>
+  <div><span class="word-grammar">verb (from अनु-√दृश् &#x27;see&#x27;), present 3rd sg.</span></div>
+  <div class="word-form">In this verse: अनुपश्यति</div>
+  <p class="word-meaning lang-en">sees, perceives (steadily)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहतो</p>
+  <div class="word-usage">
+    <div class="deva">योगी सर्वम् आत्मनि अनुपश्यति।</div>
+    <div class="usage-iast">yogī sarvam ātmani anupaśyati।</div>
+    <div class="usage-meaning lang-en">The yogi sees all in the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी सर्व काही आत्म्यात पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indec.</span></div>
+  <div class="word-form">In this verse: च</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामः च कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ ca kṛṣṇaḥ ca gacchataḥ।</div>
+    <div class="usage-meaning lang-en">Rāma and Kṛṣṇa go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">m. noun, acc. sg.</span></div>
+  <div class="word-form">In this verse: आत्मानम्</div>
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं विद्धि।</div>
+    <div class="usage-iast">ātmānaṁ viddhi।</div>
+    <div class="usage-meaning lang-en">Know the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ततस्</span>
+    <span class="word-iast">tatas</span>
+  </div>
+  <div><span class="word-grammar">indec.</span></div>
+  <div class="word-form">In this verse: ततः</div>
+  <p class="word-meaning lang-en">thence, therefore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यामुळे, म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">ततः सः गतः।</div>
+    <div class="usage-iast">tataḥ saḥ gataḥ।</div>
+    <div class="usage-meaning lang-en">Therefore he left.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून तो गेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजुगुप्सते</span>
+    <span class="word-iast">vijugupsate</span>
+  </div>
+  <div><span class="word-grammar">desiderative of √गुप् &#x27;despise, shrink from&#x27; (with वि), present 3rd sg. middle</span></div>
+  <div class="word-form">In this verse: विजुगुप्सते</div>
+  <p class="word-meaning lang-en">feels aversion, shrinks from with disgust</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किळस वाटते, तिरस्कार वाटतो</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी कुतः विजुगुप्सते।</div>
+    <div class="usage-iast">jñānī kutaḥ vijugupsate।</div>
+    <div class="usage-meaning lang-en">Why would the knower feel aversion?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानीला किळस का वाटेल?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">n. noun (past participle of √भू &#x27;be&#x27;), loc. pl.</span></div>
+  <div class="word-form">In this verse: भूतेषु</div>
+  <p class="word-meaning lang-en">in beings, in creatures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांमध्ये, प्राण्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">भूतेषु सर्वेषु एकः आत्मा विद्यते।</div>
+    <div class="usage-iast">bhūteṣu sarveṣu ekaḥ ātmā vidyate।</div>
+    <div class="usage-meaning lang-en">In all beings there is one Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांमध्ये एकच आत्मा आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The ethical fruit of non-duality: vijugupsā — disgust, the shrinking from the other — becomes impossible when the other is seen as oneself. Śaṅkara notes the logic is airtight: aversion requires a second thing to be averse to; the seer of unity has removed the condition of hatred. This is the Upanishad&#x27;s answer to mantra 3&#x27;s darkness: the ātmahan shrank from the Self, the knower shrinks from nothing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अद्वैताचे नैतिक फळ: विजुगुप्सा — किळस, दुसऱ्यापासून माघार — जेव्हा दुसरा स्वतःच म्हणून दिसतो तेव्हा अशक्य होते. शंकराचार्य तर्क अभेद्य असल्याचे नोंदवतात: तिरस्कारासाठी तिरस्कारायला दुसरी वस्तू हवी; एकत्व पाहणाऱ्याने द्वेषाची अटच काढून टाकली आहे. तिसऱ्या मंत्राच्या अंधाराला उपनिषदाचे हे उत्तर आहे: आत्महा आत्म्यापासून माघारला, ज्ञानी कशापासूनही माघारत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swami Chinmayananda</div><div class="lang-en"><div class="trans-label">English</div><p>Swamiji explains that this mantra describes the vision of the realized person, for whom the many do not veil the One. Seeing all beings in the Self means recognizing that the infinite variety of forms is only the play of names and shapes upon one changeless Consciousness, like waves upon the ocean. Seeing the Self in all beings is the reverse current: in every creature, however lowly, one beholds the same divine spark that shines in oneself. When this two-way vision becomes steady, hatred becomes a psychological impossibility — for hatred needs an &#x27;other,&#x27; and the other has vanished. The mantra thus gives the seeker both the goal and the touchstone: strive for this vision, and test your progress by the melting of aversion in your heart.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वामीजी समजावतात की हा मंत्र सिद्ध पुरुषाच्या दृष्टीचे वर्णन करतो, ज्याच्यासाठी अनेकत्व एकत्वाला झाकत नाही. सर्व भूतांना आत्म्यात पाहणे म्हणजे रूपांच्या अनंत विविधतेला एकाच अचल चैतन्यावरील नामरूपांचा खेळ म्हणून ओळखणे — समुद्रावरील लाटांसारखे. सर्व भूतांत आत्म्याला पाहणे हा उलटा प्रवाह आहे: प्रत्येक प्राण्यात, कितीही क्षुद्र असो, स्वतःत चमकणारीच दिव्य ज्योत पाहणे. जेव्हा ही दुहेरी दृष्टी स्थिर होते, तेव्हा घृणा मानसिकदृष्ट्या अशक्य होते — कारण घृणेला &#x27;दुसरा&#x27; लागतो, आणि दुसरा नाहीसा झाला आहे. अशा प्रकारे हा मंत्र साधकाला ध्येय आणि कसोटी दोन्ही देतो: ह्या दृष्टीसाठी प्रयत्न करा, आणि हृदयातील द्वेष वितळण्यावरून आपली प्रगती तपासा.</p></div></div><div class="commentary"><div class="src">Ānandagiri&#x27;s Ṭīkā (traditional sub-commentary)</div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri notes that Śaṅkara specifies the seer as the parivrāṭ-mumukṣu to show that this vision belongs to the renouncer whose mind is already turned inward; it is not a casual intellectual assent. The phrase &#x27;from the unmanifest to the immobile&#x27; is deliberately exhaustive — it leaves no being outside the Self, from the subtlest cosmic principle to the lowliest stone, so that no loophole remains for aversion. &#x27;Without distinction&#x27; (nirviśeṣa) is the key term: the Self seen in beings is not graded by the worth of its vessel, for the vessel belongs to upādhi while the Self is one. Finally, Ānandagiri stresses the logic of &#x27;tataḥ&#x27; — therefore: the absence of hatred is not a moral achievement but the inevitable consequence of this vision, as darkness cannot persist where light has come.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी नोंदवतात की शंकराचार्य द्रष्ट्याला परिव्राट्-मुमुक्षु म्हणून निर्दिष्ट करतात, ज्यावरून ही दृष्टी अंतर्मुख झालेल्या संन्याशाची आहे हे दिसते; ती निव्वळ बौद्धिक मान्यता नाही. &#x27;अव्यक्तापासून स्थावरापर्यंत&#x27; हा शब्दप्रयोग जाणीवपूर्वक संपूर्ण आहे — सूक्ष्मातसूक्ष्म वैश्विक तत्त्वापासून क्षुद्रातक्षुद्र दगडापर्यंत कोणताही प्राणी आत्म्याबाहेर ठेवत नाही, जेणेकरून द्वेषाला कोणतीही फट राहणार नाही. &#x27;निर्विशेष&#x27; हा मुख्य शब्द आहे: भूतांत पाहिला जाणारा आत्मा पात्राच्या योग्यतेनुसार श्रेणीबद्ध नसतो, कारण पात्र उपाधीचे आहे तर आत्मा एकच आहे. शेवटी आनंदगिरी &#x27;ततः&#x27; — म्हणून — ह्या तर्कावर भर देतात: घृणेचा अभाव ही नैतिक सिद्धी नसून ह्या दृष्टीचा अपरिहार्य परिणाम आहे, जसे प्रकाश आल्यावर अंधार टिकू शकत नाही.</p></div></div><div class="commentary"><div class="src">Swami Dayananda Saraswati</div><div class="lang-en"><div class="trans-label">English</div><p>Swamiji draws attention to Śaṅkara&#x27;s reasoning that hatred always needs duality: one hates only what one sees as separate from and threatening to oneself. The knower sees all beings as non-separate from the Self — &#x27;ātma-vyatiriktāni na paśyati&#x27; — and sees the Self as non-separate from all beings; with the subject-object divide gone, the emotion of hatred has no soil to grow in. The statement &#x27;tato na vijugupsate&#x27; is called a mere anuvāda because it adds no new fact; it simply draws out what is already contained in the vision described. For the student, the lesson is diagnostic: wherever aversion still arises in daily life, there the vision of oneness has not yet reached; that very aversion becomes the pointer to where inquiry must continue.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वामीजी शंकराचार्यांच्या तर्काकडे लक्ष वेधतात की घृणेला नेहमी द्वैत लागते: माणूस फक्त त्याचाच द्वेष करतो जे स्वतःहून वेगळे आणि स्वतःला धोकादायक वाटते. ज्ञानी सर्व भूतांना आत्म्याहून अभिन्न पाहतो — &#x27;आत्मव्यतिरिक्तानि न पश्यति&#x27; — आणि आत्म्याला सर्व भूतांहून अभिन्न पाहतो; कर्ता-विषय भेद गेल्यावर घृणेच्या भावनेला वाढायला मातीच उरत नाही. &#x27;ततो न विजुगुप्सते&#x27; हे विधान केवळ अनुवाद म्हटले आहे कारण त्यात नवी गोष्ट काहीच नाही; ते वर्णिलेल्या दृष्टीतच आधीपासून असलेले फक्त उघड करते. विद्यार्थ्यासाठी धडा निदानात्मक आहे: दैनंदिन जीवनात जिथे अजून द्वेष उत्पन्न होतो, तिथे एकत्वाची दृष्टी अजून पोहोचली नाही; तोच द्वेष चौकशी कुठे पुढे न्यायची ह्याचा निर्देशक बनतो.</p></div></div><div class="commentary"><div class="src">Swami Vivekananda</div><div class="lang-en"><div class="trans-label">English</div><p>For Vivekananda this is the charter of practical Vedānta and of all real ethics. Hatred, disgust and exploitation need a &#x27;second&#x27; to feed on; the one who sees the Self in every being — and every being in the Self — has no outside left to hate. All his work for others flowed, he said, from this one vision.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांसाठी हा मंत्र व्यवहार्य वेदान्ताचा आणि सर्व खऱ्या नीतिशास्त्राचा पायाच आहे. द्वेष, किळस आणि शोषण यांना जगण्यासाठी &#x27;दुसरा&#x27; लागतो; जो आत्म्याला प्रत्येक जीवात — आणि प्रत्येक जीवाला आत्म्यात — पाहतो, त्याच्यासाठी द्वेष करायला बाहेर काही उरतच नाही. इतरांसाठी केलेले आपले सर्व कार्य याच एका दर्शनातून प्रवाहित झाले, असे ते म्हणत.</p></div></div>
+<div class="recnote"><b>Textual note.</b> Sandhi form भूतान्यात्मन्येवानुपश्यति; some prints space it as भूतानि आत्मन्येवानुपश्यति.</div>
+
+<div class="pagenav"><a href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 5</div></a><a class="next" href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 7</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Īśāvāsya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ईशावास्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'isha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

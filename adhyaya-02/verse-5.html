@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Īśāvāsya 5 — The Nature of the Self: “तदेजति तन्नैजति तद्दूरे तद्वन्तिके । तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५॥” — English and Marathi translation, word-by-word analysis and commentary. Īśāvāsya Upaniṣad Study.">
+<title>Īśāvāsya 5 — The Nature of the Self</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Īśāvāsya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">&#x012a;&#x015b;&#x0101;v&#x0101;sya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">The Nature of the Self</a><span>&rsaquo;</span>
+  <span class="here">Mantra 5</span>
+</div>
+<h1>Mantra 5</h1>
+<p class="meta">Adhy&#x0101;ya 2: The Nature of the Self &middot; आत्मस्वरूपम्</p>
+<p class="chandas">Chandas &middot; Anuṣṭubh (verified: four pādas of 8 syllables each — tad-e-ja-ti tan-nai-ja-ti | tad-dū-re tad-van-ti-ke || tad-an-ta-ra-sya sar-va-sya | tad-u sar-va-syā-sya bāh-ya-taḥ)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">तदेजति तन्नैजति तद्दूरे तद्वन्तिके । तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५॥</div>
+  <div class="verse-iast">tadejati tannaijati taddūre tadvantike | tadantarasya sarvasya tadu sarvasyāsya bāhyataḥ || 5||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तत् । एजति । तत् । न । एजति । तत् । दूरे । तत् । उ । अन्तिके । तत् । अन्तः । अस्य । सर्वस्य । तत् । उ । सर्वस्य । अस्य । बाह्यतः ॥</div><div class="vig-iast">tat | ejati | tat | na | ejati | tat | dūre | tat | u | antike | tat | antaḥ | asya | sarvasya | tat | u | sarvasya | asya | bāhyataḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तत् एजति, तत् न एजति । तत् दूरे, तत् उ अन्तिके (अस्ति) । तत् अस्य सर्वस्य अन्तः, तत् उ अस्य सर्वस्य बाह्यतः (अस्ति) ॥</div><div class="vig-iast">tat ejati, tat na ejati | tat dūre, tat u antike (asti) | tat asya sarvasya antaḥ, tat u asya sarvasya bāhyataḥ (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>It moves, it moves not; it is far, and it is near indeed; it is within all this, and it is outside all this too.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते हलते, ते हलत नाही; ते दूर आहे, आणि खरोखर जवळही आहे; ते या सर्वाच्या आत आहे, आणि या सर्वाच्या बाहेरही आहे.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>न मन्त्राणां जामिताऽस्तीति पूर्वमन्त्रोक्तमप्यर्थं पुनराह -</p><p>तत् आत्मतत्त्वं यत्प्रकृतम् एजति चलति तदेव च नैजति स्वतो नैव चलति, स्वतः अचलमेव सत् चलतीवेत्यर्थः । किञ्च, तद्दूरे वर्षकोटिशतैरप्यविदुषामप्राप्यत्वाद्दूर इव । तदु अन्तिके समीपे अत्यन्तमेव विदुषाम्, आत्मत्वात् न केवलं दूरे, अन्तिके च । तत् अन्तः अभ्यन्तरे अस्य सर्वस्य, ``य आत्मा सर्वान्तरः” इति श्रुतेः, अस्य सर्वस्य जगतो नामरूपक्रियात्मकस्य । तत् उ अपि सर्वस्य अस्य बाह्यतः; व्यापित्वादाकाशवन्निरतिशयसूक्ष्मत्वादन्तः; ``प्रज्ञानघन एव” इति शासनान्निरन्तरं च ॥ ५॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>There is no defect of monotony (jāmitā, mere repetition) in the mantras; hence the meaning already stated in the previous mantra is being stated again. &#x27;That&#x27; — the Self-principle (ātmatattva) under discussion — moves (ejati means &#x27;it stirs&#x27;); and that very same one does not move — it does not move of itself; though in itself utterly motionless, it is as if moving — that is the meaning. Moreover, it is far: for the ignorant it is as if far, since it is unattainable even in hundreds of crores of years. And it is near, in the very proximity, absolutely near, for the knowers, since it is the Self; it is not only far, it is also near. It is within — in the interior — of all this, this entire world constituted of name, form and action, according to the śruti, &#x27;the Self who is the innermost of all&#x27; (ya ātmā sarvāntaraḥ). It is also outside all this: by reason of its pervasiveness it is like space (ākāśa); by reason of its unsurpassable subtlety it is within; and by the scriptural teaching, &#x27;it is a mass of consciousness alone&#x27; (prajñānaghana eva), it is unbroken, without interval.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मंत्रांत केवळ पुनरुक्तीचा (जामिता) दोष नाही; म्हणून मागील मंत्रात सांगितलेलाच अर्थ पुन्हा सांगितला जात आहे. &#x27;ते&#x27; — म्हणजे चर्चिला जाणारा आत्मतत्त्व — हालते (एजति म्हणजे &#x27;हले&#x27;); आणि तेच मुळीच हालत नाही — स्वतःहून मुळीच हालत नाही; स्वतः अगदी अचल असूनही जणू हालते — असा अर्थ आहे. शिवाय, ते दूर आहे: अज्ञान्यांसाठी ते जणू दूरच आहे, कारण शेकडो कोट्यवधी वर्षांतही ते अप्राप्य आहे. आणि ते अगदी समीप, अत्यंत जवळ आहे — ज्ञान्यांसाठी, कारण तेच आत्मा आहे; ते केवळ दूरच नाही, जवळही आहे. ते ह्या सर्वांच्या अंतरी आहे — नामरूपक्रियात्मक असलेल्या ह्या संपूर्ण जगाच्या आत — &#x27;सर्वांचा अंतरात्मा जो आत्मा&#x27; (य आत्मा सर्वान्तरः) ह्या श्रुतीनुसार. ते ह्या सर्वांच्या बाहेरही आहे: व्यापक असल्यामुळे ते आकाशासारखे आहे; अतिशय सूक्ष्म असल्यामुळे ते अंतरी आहे; आणि &#x27;केवळ प्रज्ञानघनच&#x27; (प्रज्ञानघन एव) ह्या शास्त्रवचनानुसार ते अखंड, अंतररहित आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pron., n. nom. sg.</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">that, it (the Self)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते (आत्मा)</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यं शिवं सुन्दरम्।</div>
+    <div class="usage-iast">tat satyaṁ śivaṁ sundaram।</div>
+    <div class="usage-meaning lang-en">That is true, auspicious, beautiful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य, शिव, सुंदर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एज्</span>
+    <span class="word-iast">ej</span>
+  </div>
+  <div><span class="word-grammar">verb √एज् (1st cl. &#x27;move, tremble&#x27;), present 3rd sg.</span></div>
+  <div class="word-form">In this verse: एजति</div>
+  <p class="word-meaning lang-en">moves, trembles</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हलते</p>
+  <div class="word-usage">
+    <div class="deva">वायौ पत्रम् एजति।</div>
+    <div class="usage-iast">vāyau patram ejati।</div>
+    <div class="usage-meaning lang-en">The leaf trembles in the wind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाऱ्यात पान हलते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indec.</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">सः न गच्छति।</div>
+    <div class="usage-iast">saḥ na gacchati।</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दूर</span>
+    <span class="word-iast">dūra</span>
+  </div>
+  <div><span class="word-grammar">n. noun/adj., nom. sg.</span></div>
+  <div class="word-form">In this verse: दूरे</div>
+  <p class="word-meaning lang-en">far, distant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूर</p>
+  <div class="word-usage">
+    <div class="deva">ग्रामः दूरे अस्ति।</div>
+    <div class="usage-iast">grāmaḥ dūre asti।</div>
+    <div class="usage-meaning lang-en">The village is far.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गाव दूर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उ</span>
+    <span class="word-iast">u</span>
+  </div>
+  <div><span class="word-grammar">indec. particle (emphatic)</span></div>
+  <div class="word-form">In this verse: उ</div>
+  <p class="word-meaning lang-en">indeed, verily</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, तर</p>
+  <div class="word-usage">
+    <div class="deva">सः उ आगतः।</div>
+    <div class="usage-iast">saḥ u āgataḥ।</div>
+    <div class="usage-meaning lang-en">He has indeed come.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखर आला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तिक</span>
+    <span class="word-iast">antika</span>
+  </div>
+  <div><span class="word-grammar">n. noun, nom. sg.</span></div>
+  <div class="word-form">In this verse: अन्तिके</div>
+  <p class="word-meaning lang-en">near, proximity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जवळ</p>
+  <div class="word-usage">
+    <div class="deva">नदी अन्तिके अस्ति।</div>
+    <div class="usage-iast">nadī antike asti।</div>
+    <div class="usage-meaning lang-en">The river is near.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नदी जवळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तर्</span>
+    <span class="word-iast">antar</span>
+  </div>
+  <div><span class="word-grammar">indec.</span></div>
+  <div class="word-form">In this verse: अन्तः</div>
+  <p class="word-meaning lang-en">within, inside</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत</p>
+  <div class="word-usage">
+    <div class="deva">गृहस्य अन्तः दीपः ज्वलति।</div>
+    <div class="usage-iast">gṛhasya antaḥ dīpaḥ jvalati।</div>
+    <div class="usage-meaning lang-en">A lamp burns inside the house.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घरात दिवा जळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adj., n. gen. sg.</span></div>
+  <div class="word-form">In this verse: सर्वस्य</div>
+  <p class="word-meaning lang-en">of all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांचा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वस्य जगतः ईश्वरः।</div>
+    <div class="usage-iast">sarvasya jagataḥ īśvaraḥ।</div>
+    <div class="usage-meaning lang-en">The Lord of the whole world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जगाचा ईश्वर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pron., n. gen. sg.</span></div>
+  <div class="word-form">In this verse: अस्य</div>
+  <p class="word-meaning lang-en">of this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याचा</p>
+  <div class="word-usage">
+    <div class="deva">अस्य ग्रन्थस्य अर्थः गहनः।</div>
+    <div class="usage-iast">asya granthasya arthaḥ gahanaḥ।</div>
+    <div class="usage-meaning lang-en">The meaning of this book is profound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या ग्रंथाचा अर्थ गहन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बाह्यतस्</span>
+    <span class="word-iast">bāhyatas</span>
+  </div>
+  <div><span class="word-grammar">indec. (from बहिस् &#x27;outside&#x27;)</span></div>
+  <div class="word-form">In this verse: बाह्यतः</div>
+  <p class="word-meaning lang-en">outside, externally</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेर</p>
+  <div class="word-usage">
+    <div class="deva">सः बाह्यतः स्थितः।</div>
+    <div class="usage-iast">saḥ bāhyataḥ sthitaḥ।</div>
+    <div class="usage-meaning lang-en">He stands outside.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो बाहेर उभा आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Four couplets of deliberate contradiction — the Upanishad&#x27;s way of saying what cannot be said positively. Śaṅkara: &#x27;it moves&#x27; refers to the Self as the inner controller appearing through upādhis (limiting adjuncts); &#x27;it moves not&#x27; is its own nature. Far to the ignorant, near to the knower — nearer than the breath; within all as its essence, outside all as untouched by it. Hold both sides at once, and the mind&#x27;s either/or breaks open.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जाणीवपूर्वक विरोधाभासांची चार युग्मे — सकारात्मकपणे जे सांगता येत नाही ते सांगण्याचा उपनिषदाचा मार्ग. शंकराचार्य: &#x27;ते हलते&#x27; म्हणजे उपाधींतून दिसणारा अंतर्यामी म्हणून आत्मा; &#x27;ते हलत नाही&#x27; हा त्याचा स्वभाव. अज्ञानीला दूर, ज्ञानीला जवळ — श्वासापेक्षाही जवळ; सर्वाच्या आत सार म्हणून, सर्वाच्या बाहेर अलिप्त म्हणून. दोन्ही बाजू एकाच वेळी धरा, आणि मनाचा &#x27;एकतर/किंवा&#x27; तुटून उघडतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ānandagiri&#x27;s Ṭīkā (traditional sub-commentary)</div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri clarifies that the apparent contradictions — moving yet motionless, far yet near — do not divide the Self into parts; they describe one indivisible Reality from the standpoint of the seeker&#x27;s state. &#x27;Moves&#x27; is spoken from the standpoint of upādhi, the limiting adjuncts of mind and senses through which the Self appears active, while &#x27;does not move&#x27; states its true nature, which is changeless. Farness belongs to avidyā, the ignorance that projects distance onto what is ever-attained; nearness belongs to vidyā, knowledge that reveals the Self as one&#x27;s own being. Thus the mantra is not loose poetry but a precise teaching device that dissolves the seeker&#x27;s false spatial imagination about the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी स्पष्ट करतात की हालणारा पण अचल, दूर पण जवळ असे वाटणारे विरोध आत्म्याचे भाग पाडत नाहीत; ते एकाच अखंड सत्याचे साधकाच्या अवस्थेनुसार वर्णन करतात. &#x27;हालते&#x27; हे उपाधीच्या — मन-इंद्रियांच्या मर्यादित उपाधींच्या — दृष्टिकोनातून सांगितले आहे, ज्यांच्यामार्फत आत्मा क्रियाशील भासतो; तर &#x27;हालत नाही&#x27; हे त्याचे खरे स्वरूप सांगते, जे अपरिवर्तनीय आहे. दूरपणा अविद्येचा आहे, जी नित्यप्राप्त असलेल्यावर अंतराचा आभास निर्माण करते; जवळपणा विद्येचा आहे, जी आत्मा स्वतःचेच स्वरूप आहे हे प्रकट करते. म्हणून हा मंत्र निव्वळ काव्य नसून साधकाच्या आत्म्याविषयीच्या खोट्या स्थळकल्पना विरघळवणारे अचूक शिकवण-साधन आहे.</p></div></div><div class="commentary"><div class="src">Swami Dayananda Saraswati</div><div class="lang-en"><div class="trans-label">English</div><p>Swamiji explains that &#x27;it moves&#x27; refers to the world of name and form, which is nothing but the Self appearing in motion, while in truth the Self never stirs, being the changeless witness of all movement. It is far for the one who looks outward through the senses, seeking truth in objects, scriptures, or heavens; yet it is nearer than near for the one who turns inward, because it is the very &#x27;I&#x27; doing the seeking. To say it is both within and without means no experience can be outside awareness — every perception happens within consciousness, and consciousness pervades every perception. The mantra thus redirects the seeker from the search for a distant God to the recognition of the ever-present Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वामीजी समजावतात की &#x27;ते हालते&#x27; हे नामरूपाच्या जगाला उद्देशून आहे, जे हालताना दिसणाऱ्या आत्म्याशिवाय दुसरे काही नाही; तर सत्यात आत्मा कधीच हेलकावे खात नाही, कारण तो सर्व हालचालींचा अचल साक्षी आहे. इंद्रियांमार्फत बाहेर पाहणाऱ्यासाठी — वस्तूंत, शास्त्रांत, स्वर्गांत सत्य शोधणाऱ्यासाठी — तो दूर आहे; पण अंतर्मुख होणाऱ्यासाठी तो जवळातजवळ आहे, कारण शोध घेणारा &#x27;मी&#x27;च तो आहे. तो अंतरी आणि बाहेर दोन्ही आहे ह्याचा अर्थ कोणताही अनुभव जाणिवेबाहेर असू शकत नाही — प्रत्येक प्रत्यय जाणिवेतच घडतो आणि जाणीव प्रत्येक प्रत्ययात व्यापते. अशा प्रकारे हा मंत्र साधकाला दूरच्या देवाच्या शोधापासून नित्यसन्निहित आत्म्याच्या ओळखीकडे वळवतो.</p></div></div><div class="commentary"><div class="src">Swami Paramarthananda</div><div class="lang-en"><div class="trans-label">English</div><p>Swamiji points out the deliberate paradox as a teaching strategy: every attribute the mind can grasp — motion, distance, location — is applied and then cancelled, so that the mind is forced to release all concepts and rest in the attributeless Self. &#x27;Far for the ignorant, near for the knower&#x27; shows that bondage and liberation are not two different places but two different understandings of the same ever-present Reality. Being within all and outside all, the Self is the content of every experience and the container of the universe — nothing is apart from it. The practical import is śravaṇa leading to this recognition: the Self is not an object to be attained in time but the subject ever attained, only to be known.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वामीजी सांगतात की हा जाणीवपूर्वक विरोधाभास एक शिकवण-युक्ती आहे: मनाला पकडता येणारे प्रत्येक विशेषण — गती, अंतर, स्थान — प्रथम लावले जाते आणि मग रद्द केले जाते, जेणेकरून मन सर्व कल्पना सोडून निर्गुण आत्म्यात विश्रांती घेते. &#x27;अज्ञान्यासाठी दूर, ज्ञान्यासाठी जवळ&#x27; हे दाखवते की बंध आणि मोक्ष ही दोन वेगळी ठिकाणे नसून त्याच नित्यसन्निहित सत्याची दोन वेगळी समजुती आहेत. सर्वांच्या अंतरी आणि सर्वांच्या बाहेर असल्यामुळे आत्मा प्रत्येक अनुभवाचा आशय आहे आणि विश्वाचा आधारही आहे — त्याच्यापासून वेगळे काही नाही. ह्याचा व्यावहारिक अर्थ श्रवणातून ही ओळख होणे हा आहे: आत्मा हा काळात प्राप्त करावयाची वस्तू नसून नित्यप्राप्त कर्ताच आहे, फक्त जाणायचा आहे.</p></div></div><div class="commentary"><div class="src">Swami Sivananda</div><div class="lang-en"><div class="trans-label">English</div><p>Sivananda resolves the contradictions in the meditation hall rather than in logic. &#x27;It moves&#x27; — because wherever you go, you go within it; &#x27;it moves not&#x27; — because it was never absent from any point. It is far for the mind turned outward to objects, and nearer than the breath for the mind turned within; distance here measures attention, not space.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिवानंद हे विरोधाभास तर्कात नव्हे तर ध्यानकक्षात सोडवतात. &#x27;ते चालते&#x27; — कारण जिकडे जाल तिकडे त्याच्यातच जाता; &#x27;ते चालत नाही&#x27; — कारण ते कोणत्याही बिंदूपासून कधी अनुपस्थित नव्हते. बाह्य विषयांकडे वळलेल्या मनाला ते दूर आहे, आणि आत वळलेल्या मनाला ते श्वासाहूनही जवळ आहे; येथे अंतर हे लक्षाचे माप आहे, अवकाशाचे नव्हे.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 6</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Īśāvāsya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ईशावास्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'isha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

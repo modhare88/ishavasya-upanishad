@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Īśāvāsya 18 — The Final Prayers: “अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् । युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते…” — English and Marathi translation, word-by-word analysis and commentary. Īśāvāsya Upaniṣad Study.">
+<title>Īśāvāsya 18 — The Final Prayers</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Īśāvāsya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">&#x012a;&#x015b;&#x0101;v&#x0101;sya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">The Final Prayers</a><span>&rsaquo;</span>
+  <span class="here">Mantra 18</span>
+</div>
+<h1>Mantra 18</h1>
+<p class="meta">Adhy&#x0101;ya 4: The Final Prayers &middot; अन्तिमाः प्रार्थनाः</p>
+<p class="chandas">Chandas &middot; Irregular Vedic metre — lines of 22 and 20 syllables (no fixed classical chandas)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् । युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम ॥ १८॥</div>
+  <div class="verse-iast">agne naya supathā rāye asmānviśvāni deva vayunāni vidvān | yuyodhyasmajjuhurāṇameno bhūyiṣṭhāṁ te namauktiṁ vidhema || 18||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अग्ने । नय । सु-पथा । राये । अस्मान् । विश्वानि । देव । वयुनानि । विद्वान् । युयोधि । अस्मत् । जुहुराणम् । एनः । भूयिष्ठाम् । ते । नमः-उक्तिम् । विधेम ॥</div><div class="vig-iast">agne | naya | su-pathā | rāye | asmān | viśvāni | deva | vayunāni | vidvān | yuyodhi | asmat | juhurāṇam | enaḥ | bhūyiṣṭhām | te | namaḥ-uktim | vidhema ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अग्ने, विश्वानि वयुनानि विद्वान् देव! अस्मान् सुपथा राये नय । अस्मत् जुहुराणम् एनः युयोधि । ते भूयिष्ठां नमउक्तिं विधेम ॥</div><div class="vig-iast">agne, viśvāni vayunāni vidvān deva! asmān supathā rāye naya | asmat juhurāṇam enaḥ yuyodhi | te bhūyiṣṭhāṁ namauktiṁ vidhema ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Agni, lead us by the good path to bliss, O god, knowing all our ways. Ward off from us the deceitful sin; we shall offer thee the fullest utterance of homage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे अग्ने, चांगल्या मार्गाने आम्हाला कल्याणाकडे (रायाकडे) ने, हे देवा, आमचे सर्व मार्ग जाणणाऱ्या. आमच्यापासून कुटिल पाप दूर कर; आम्ही तुला पूर्णतम नमस्कारोक्ती अर्पण करू.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>पुनरन्येन मन्त्रेण मार्गं याचते -
+हे अग्ने नय गमय सुपथा शोभनेन मार्गेण । सुपथेति विशेषणं दक्षिणमार्गनिवृत्त्यर्थम् । निर्विण्णोऽहं दक्षिणेन मार्गेण गतागतलक्षणेन; अतो याचे त्वां पुनः पुनः गमनागमनवर्जितेन शोभनेन पथा नय । राये धनाय, कर्मफलभोगायेत्यर्थः । अस्मान् यथोक्तधर्मफलविशिष्टान् विश्वानि सर्वाणि हे देव वयुनानि कर्माणि, प्रज्ञानानि वा विद्वान् जानन् । किंच, युयोधि वियोजय विनाशय अस्मत् अस्मत्तः जुहुराणं कुटिलं वञ्चनात्मकम् एनः पापम् । ततो वयं विशुद्धाः सन्तः इष्टं प्राप्स्याम इत्यभिप्रायः । किन्तु वयमिदानीं ते न शक्नुमः परिचर्यां कर्तुं; भूयिष्ठाम् बहुतरां ते तुभ्यं नमौक्तिम् नमस्कारेण परिचरेम इत्यर्थः ॥
+``अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते”, ``विनाशेन मृत्युं तीर्त्वा असम्भूत्याऽमृतमश्नुत” इति श्रुत्वा केचित्संशयं कुर्वन्ति । अतस्तन्निर्धारणार्थं सङ्क्षेपतो विचारणां करिष्यामः । तत्र तावत्किंनिमित्तः संशय इति, उच्यते - विद्याशब्देन मुख्या परमात्मविद्यैव कस्मान्न गृह्यते, अमृतत्वं च ? ननूक्तायाः परमात्मविद्यायाः कर्मणश्च विरोधात्समुच्चयानुपपत्तिः । सत्यम् । विरोधस्तु नावगम्यते, विरोधाविरोधयोः शास्त्रप्रमाणकत्वात्; यथाऽविद्यानुष्ठानं विद्योपासनं च शास्त्रप्रमाणकं, तथा तद्विरोधाविरोधावपि । यथ च ``न हिंस्यात्सर्वा भूतानि” इति शास्त्रादवगतं पुनः शास्त्रेणैव बाध्यते ``अध्वरे पशुं हिंस्यात्” इति, एवं विद्याविद्ययोरपि स्यात्; विद्याकर्मणोश्च समुच्चयः । न ; ``दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता” इति श्रुतेः । ``विद्यां चाविद्यां च” इति वचनादविरोध इति चेत्, न; हेतुस्वरूपफलविरोधात् । विद्याविद्याविरोधाविरोधयोर्विकल्पासम्भवात् समुच्चयविधानादविरोध एवेति चेत्, न; सहसम्भवानुपपत्तिः । क्रमेणैकाश्रये स्यातां विद्याविद्ये इति चेत्, न; विद्योत्पत्तौ तदाश्रयेऽविद्यानुपपत्तिः; न हि अग्निरुष्णः प्रकाशश्च इति विज्ञानोत्पत्तौ यस्मिन्नाश्रये तदुत्पन्नं, तस्मिन्नेवाश्रये शीतोऽग्निरप्रकाशो वा इत्यविद्याया उत्पत्तिः । नापि संशयः अज्ञानं वा, ``यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः” इति शोकमोहाद्यसम्भवश्रुतेः ।``अमृतमश्नुत” इत्यापेक्षिकममृतं; विद्याशब्देन परमात्मविद्याग्रहणे ``हिरण्मयेन” इत्यादिना द्वारमार्गयाचनमनुत्पन्नं स्यात् । तस्माद् यथाव्याख्यात एव मन्त्राणामर्थ इत्युपरम्यते ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Once more, by another mantra, he begs for the path — O Agni, lead (naya, gamaya) by the good path (supathā, the beautiful path). The qualifier &#x27;good&#x27; (su-) serves to exclude the southern path (dakṣiṇa-mārga-nivṛttyartham). I am weary (nirviṇṇa) of the southern path, which is characterized by going and coming (gatāgata-lakṣaṇena); therefore I beseech you again and again (punaḥ punaḥ): lead by the beautiful path that is free from going and coming (gamanāgamana-varjita). &#x27;Rāye&#x27; — for wealth (dhanāya), i.e. for the enjoyment of the fruit of rites (karma-phala-bhogāya) — such is the meaning. Us — distinguished by the fruit of the dharma described above (yathokta-dharma-phala-viśiṣṭān). &#x27;Viśvāni&#x27; — all; O god (deva); &#x27;vayunāni&#x27; — deeds (karmāṇi), or knowings (prajñānāni); &#x27;vidvān&#x27; — knowing (jānan). Moreover: &#x27;yuyodhi&#x27; — separate (viyojaya), disjoin, destroy (vināśaya) — from us (asmat, asmattaḥ) — &#x27;juhurāṇam&#x27; — the crooked (kuṭilam), of deceitful nature (vañcanātmakam) — &#x27;enaḥ&#x27; — sin (pāpam). Then, becoming purified (viśuddhāḥ), we shall attain the desired (iṣṭam prāpsyāmaḥ) — such is the intention (abhiprāya). But now (idānīm) we are not able to perform your service (paricaryā); &#x27;bhūyiṣṭhām&#x27; — the most abundant (bahutarām); &#x27;te&#x27; — to you (tubhyam); &#x27;nama-uktim&#x27; — homage — we would worship with prostration (namaskāreṇa paricarem) — such is the meaning. [Here begins the concluding inquiry.] Having heard &#x27;By avidyā one crosses over death; by vidyā one attains immortality,&#x27; and &#x27;By vināśa one crosses over death; by asambhūti one attains immortality,&#x27; some raise a doubt. Therefore, to determine that matter, we shall briefly undertake an inquiry. Now, what is the ground of the doubt? It is stated: why should the word &#x27;vidyā&#x27; not be taken in its primary sense — as the knowledge of the Supreme Self (paramātma-vidyā) itself — and &#x27;immortality&#x27; as liberation? But surely, one may object: because of the contradiction between the aforementioned knowledge of the Supreme Self and ritual action, their combination (samuccaya) is impossible. True. But the contradiction is not established; for both contradiction and non-contradiction are known through scripture as the means of knowledge (śāstra-pramāṇakatvāt). Just as the performance of avidyā (ritual works) and the upāsanā that is vidyā (meditation) are known through scripture, so too are their contradiction and non-contradiction. And just as what is known from scripture — &#x27;One shall not injure any being&#x27; — is again set aside by scripture itself — &#x27;One shall slay the animal at the sacrifice&#x27; — so too it may be with vidyā and avidyā; thus there would be a combination of vidyā and karma. No; because of the śruti: &#x27;Far apart are these two, opposite, going in different directions — avidyā, and that which is known as vidyā&#x27; (Kaṭha Upaniṣad). If it be said that from the statement &#x27;both vidyā and avidyā&#x27; there is non-contradiction — no; because their cause (hetu), nature (svarūpa), and fruit (phala) are contradictory. If it be said: since it is impossible to choose (vikalpa) between the contradiction and non-contradiction of vidyā and avidyā, and since combination is enjoined, therefore there is only non-contradiction — no; because their co-existence is impossible. If it be said: they may exist in one locus successively (krameṇa) — no; for when vidyā has arisen, avidyā is impossible in its locus. For it is not the case that when the knowledge &#x27;fire is hot and luminous&#x27; has arisen in the locus in which it arose, there arises in that very locus the ignorance &#x27;fire is cold or non-luminous.&#x27; Nor can there be doubt or wrong knowledge either; for the śruti declares the impossibility of grief, delusion, and the like: &#x27;When, to the knower, all beings have become the Self itself, where is delusion, where is grief, for one who sees oneness everywhere?&#x27; (Īśā 7). &#x27;Attains immortality&#x27; — this is relative (āpekṣika) immortality. If the word &#x27;vidyā&#x27; were taken to mean the knowledge of the Supreme Self, the prayer for the door and the path — beginning with &#x27;hiraṇmayena&#x27; — would be purposeless. Therefore the meaning of the mantras is just as expounded; here we conclude.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुन्हा दुसऱ्या मंत्राने मार्गाची याचना करतो — हे अग्ने, ने (नय, गमय) सन्मार्गाने (सुपथा, शोभन मार्गाने). &#x27;सु&#x27; हे विशेषण दक्षिणमार्गाच्या निवृत्तीसाठी (दक्षिणमार्गनिवृत्त्यर्थम्) आहे. मी दक्षिणमार्गाने निर्विण्ण (कंटाळलेला) आहे, जो गमनागमनलक्षणी आहे; म्हणून मी तुला पुनः पुन्हा याचना करतो: गमनागमनवर्जित शोभन पथाने ने. &#x27;राये&#x27; — धनासाठी (धनाय), म्हणजे कर्मफलभोगासाठी (कर्मफलभोगाय) — असा अर्थ. आम्हाला — वर सांगितलेल्या धर्मफलाने विशिष्ट असलेल्यांना. &#x27;विश्वानि&#x27; — सर्व; हे देव; &#x27;वयुनानि&#x27; — कर्मे (कर्माणि), किंवा ज्ञाने (प्रज्ञानानि); &#x27;विद्वान्&#x27; — जाणणारा (जानन्). आणखी: &#x27;युयोधि&#x27; — वियोग कर (वियोजय), नाश कर (विनाशय) — आमच्यापासून (अस्मत्, अस्मत्तः) — &#x27;जुहुराणम्&#x27; — कुटिल (कुटिलं), वंचनात्मक (वञ्चनात्मकम्) — &#x27;एनः&#x27; — पाप (पापम्). मग आम्ही विशुद्ध होऊन इष्ट प्राप्त करू (इष्टं प्राप्स्यामः) — असा अभिप्राय. पण आता आम्ही तुझी परिचर्या करण्यास समर्थ नाही; &#x27;भूयिष्ठाम्&#x27; — बहुतर (बहुतराम्); &#x27;ते&#x27; — तुला (तुभ्यम्); &#x27;नमौक्तिम्&#x27; — नमस्काराने परिचर्या करू (नमस्कारेण परिचरेम) — असा अर्थ. [येथे शेवटचा विचार सुरू होतो.] &#x27;&#x27;अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते&#x27;&#x27;, &#x27;&#x27;विनाशेन मृत्युं तीर्त्वा असम्भूत्याऽमृतमश्नुते&#x27;&#x27; असे ऐकून काहीजण संशय करतात. म्हणून त्याचा निर्णय करण्यासाठी आम्ही संक्षेपाने विचारणा करू. तेथे आधी — संशयाचे निमित्त काय? असे सांगितले जाते — विद्याशब्दाने मुख्य परमात्मविद्याच का घेऊ नये, आणि अमृतत्वही (मोक्ष)? पण वर सांगितलेल्या परमात्मविद्येचा व कर्माचा विरोध असल्यामुळे समुच्चयाची अनुपपत्ती आहे, असे कोणी म्हणेल. सत्य आहे. पण विरोध अवगत होत नाही; कारण विरोध व अविरोध हे दोन्ही शास्त्रप्रमाणक आहेत. ज्याप्रमाणे अविद्येचे अनुष्ठान व विद्यारूप उपासना शास्त्रप्रमाणक आहेत, त्याप्रमाणे त्यांचा विरोध व अविरोधही. आणि ज्याप्रमाणे शास्त्रावरून अवगत झालेले — &#x27;&#x27;न हिंस्यात् सर्वा भूतानि&#x27;&#x27; (कोणत्याही प्राण्याची हिंसा करू नये) — पुन्हा शास्त्रानेच बाधित होते — &#x27;&#x27;अध्वरे पशुं हिंस्यात्&#x27;&#x27; (यज्ञात पशूची हिंसा करावी) — त्याप्रमाणे विद्या व अविद्या यांचेबाबतही होईल; आणि विद्या व कर्म यांचा समुच्चय होईल. नाही; कारण श्रुती आहे: &#x27;&#x27;दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता&#x27;&#x27; (ही दोन्ही — अविद्या आणि विद्या म्हणून ज्ञात — दूर, विपरीत, विरुद्ध दिशांना जाणारी आहेत). &#x27;&#x27;विद्यां चाविद्यां च&#x27;&#x27; या वचनावरून अविरोध आहे, असे म्हणाल तर — नाही; कारण हेतू, स्वरूप व फल यांचा विरोध आहे. विद्या व अविद्या यांच्या विरोध व अविरोध यांमध्ये विकल्प असंभव असल्यामुळे, आणि समुच्चयाचे विधान असल्यामुळे, अविरोधच आहे, असे म्हणाल तर — नाही; कारण सहसंभवाची अनुपपत्ती आहे. क्रमाने एकाच आश्रयात विद्या व अविद्या असतील, असे म्हणाल तर — नाही; कारण विद्येची उत्पत्ती झाली असता तिच्या आश्रयात अविद्येची अनुपपत्ती आहे. कारण &#x27;अग्नी उष्ण व प्रकाशमान आहे&#x27; असे विज्ञान ज्या आश्रयात उत्पन्न झाले, त्याच आश्रयात &#x27;अग्नी शीतल किंवा अप्रकाश आहे&#x27; अशी अविद्या उत्पन्न होत नाही. संशय किंवा अज्ञानही असू शकत नाही; कारण शोक, मोह आदिंच्या असंभावाची श्रुती आहे: &#x27;&#x27;यस्मिन् सर्वाणि भूतानि आत्मैवाभूद् विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥&#x27;&#x27; &#x27;&#x27;अमृतमश्नुते&#x27;&#x27; — हे आपेक्षिक अमृत आहे. विद्याशब्दाने परमात्मविद्येचे ग्रहण केले तर &#x27;&#x27;हिरण्मयेन&#x27;&#x27; इत्यादींनी केलेली द्वार व मार्ग यांची याचना निरर्थक (अनुत्पन्न) होईल. म्हणून मंत्रांचा अर्थ जसा व्याख्यान केला तसाच आहे; येथे उपरम होतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नि</span>
+    <span class="word-iast">agni</span>
+  </div>
+  <div><span class="word-grammar">m. noun, voc. sg.</span></div>
+  <div class="word-form">In this verse: अग्ने</div>
+  <p class="word-meaning lang-en">O Agni (fire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अग्ने</p>
+  <div class="word-usage">
+    <div class="deva">अग्ने नः पाहि।</div>
+    <div class="usage-iast">agne naḥ pāhi।</div>
+    <div class="usage-meaning lang-en">O Agni, protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अग्ने, आमचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नी</span>
+    <span class="word-iast">nī</span>
+  </div>
+  <div><span class="word-grammar">verb √नी (1st cl. &#x27;lead&#x27;), imperative 2nd sg.</span></div>
+  <div class="word-form">In this verse: नय</div>
+  <p class="word-meaning lang-en">lead!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ने!</p>
+  <div class="word-usage">
+    <div class="deva">मां सुपथा नय।</div>
+    <div class="usage-iast">māṁ supathā naya।</div>
+    <div class="usage-meaning lang-en">Lead me by the good path.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला चांगल्या मार्गाने ने.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुपथ</span>
+    <span class="word-iast">supatha</span>
+  </div>
+  <div><span class="word-grammar">m. noun (compound: सु + पथिन् &#x27;good path&#x27;), instr. sg.</span></div>
+  <div class="word-form">In this verse: सु-पथा</div>
+  <p class="word-meaning lang-en">by the good path</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगल्या मार्गाने</p>
+  <div class="word-usage">
+    <div class="deva">सुपथा गच्छ।</div>
+    <div class="usage-iast">supathā gaccha।</div>
+    <div class="usage-meaning lang-en">Go by the good path.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगल्या मार्गाने जा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रै</span>
+    <span class="word-iast">rai</span>
+  </div>
+  <div><span class="word-grammar">f. noun (रै &#x27;wealth, bliss&#x27;), dat. sg.</span></div>
+  <div class="word-form">In this verse: राये</div>
+  <p class="word-meaning lang-en">to bliss, to prosperity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्याणाकडे</p>
+  <div class="word-usage">
+    <div class="deva">राये नमः।</div>
+    <div class="usage-iast">rāye namaḥ।</div>
+    <div class="usage-meaning lang-en">Homage to prosperity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्याणाला नमस्कार.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मद्</span>
+    <span class="word-iast">asmad</span>
+  </div>
+  <div><span class="word-grammar">pron., acc. pl.</span></div>
+  <div class="word-form">In this verse: अस्मान्</div>
+  <p class="word-meaning lang-en">us</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्हाला</p>
+  <div class="word-usage">
+    <div class="deva">अस्मान् रक्ष।</div>
+    <div class="usage-iast">asmān rakṣa।</div>
+    <div class="usage-meaning lang-en">Protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्व</span>
+    <span class="word-iast">viśva</span>
+  </div>
+  <div><span class="word-grammar">adj., n. acc. pl.</span></div>
+  <div class="word-form">In this verse: विश्वानि</div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">विश्वानि भूतानि सुखिनः।</div>
+    <div class="usage-iast">viśvāni bhūtāni sukhinaḥ।</div>
+    <div class="usage-meaning lang-en">May all beings be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राणी सुखी होवोत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वयुन</span>
+    <span class="word-iast">vayuna</span>
+  </div>
+  <div><span class="word-grammar">n. noun, acc. pl.</span></div>
+  <div class="word-form">In this verse: वयुनानि</div>
+  <p class="word-meaning lang-en">ways, courses, acts of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मार्ग, कृत्ये</p>
+  <div class="word-usage">
+    <div class="deva">वयुनानि विद्वान् देवः।</div>
+    <div class="usage-iast">vayunāni vidvān devaḥ।</div>
+    <div class="usage-meaning lang-en">The god who knows all ways.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व मार्ग जाणणारा देव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्वस्</span>
+    <span class="word-iast">vidvān</span>
+  </div>
+  <div><span class="word-grammar">pres. participle (from √विद् &#x27;know&#x27;), m. nom. sg.</span></div>
+  <div class="word-form">In this verse: विद्वान्</div>
+  <p class="word-meaning lang-en">knowing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणणारा</p>
+  <div class="word-usage">
+    <div class="deva">विद्वान् सर्वं पश्यति।</div>
+    <div class="usage-iast">vidvān sarvaṁ paśyati।</div>
+    <div class="usage-meaning lang-en">The knower sees all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी सर्व पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युयोधि</span>
+    <span class="word-iast">yuyodhi</span>
+  </div>
+  <div><span class="word-grammar">verb (from √युध् &#x27;ward off, fight&#x27;), imperative 2nd sg.</span></div>
+  <div class="word-form">In this verse: युयोधि</div>
+  <p class="word-meaning lang-en">ward off! keep away!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूर कर!</p>
+  <div class="word-usage">
+    <div class="deva">पापं युयोधि।</div>
+    <div class="usage-iast">pāpaṁ yuyodhi।</div>
+    <div class="usage-meaning lang-en">Ward off evil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप दूर कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जुहुराण</span>
+    <span class="word-iast">juhurāṇa</span>
+  </div>
+  <div><span class="word-grammar">pres. participle (from √ह्वृ &#x27;be crooked&#x27;), n. acc. sg.</span></div>
+  <div class="word-form">In this verse: जुहुराणम्</div>
+  <p class="word-meaning lang-en">deceitful, crooked</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुटिल</p>
+  <div class="word-usage">
+    <div class="deva">जुहुराणं मनः त्यज।</div>
+    <div class="usage-iast">juhurāṇaṁ manaḥ tyaja।</div>
+    <div class="usage-meaning lang-en">Abandon the deceitful mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुटिल मन सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एनस्</span>
+    <span class="word-iast">enas</span>
+  </div>
+  <div><span class="word-grammar">n. noun, acc. sg.</span></div>
+  <div class="word-form">In this verse: एनः</div>
+  <p class="word-meaning lang-en">sin, guilt</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप</p>
+  <div class="word-usage">
+    <div class="deva">एनः क्षमस्व।</div>
+    <div class="usage-iast">enaḥ kṣamasva।</div>
+    <div class="usage-meaning lang-en">Forgive the sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप क्षमा कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूयिष्ठ</span>
+    <span class="word-iast">bhūyiṣṭha</span>
+  </div>
+  <div><span class="word-grammar">adj. (superlative of भूयस् &#x27;great&#x27;), f. acc. sg.</span></div>
+  <div class="word-form">In this verse: भूयिष्ठाम्</div>
+  <p class="word-meaning lang-en">fullest, greatest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णतम</p>
+  <div class="word-usage">
+    <div class="deva">भूयिष्ठां भक्तिं विधेम।</div>
+    <div class="usage-iast">bhūyiṣṭhāṁ bhaktiṁ vidhema।</div>
+    <div class="usage-meaning lang-en">May we offer the fullest devotion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही पूर्णतम भक्ती अर्पण करू.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमउक्ति</span>
+    <span class="word-iast">namaukti</span>
+  </div>
+  <div><span class="word-grammar">f. noun (compound: नमस् + उक्ति &#x27;utterance of homage&#x27;), acc. sg.</span></div>
+  <div class="word-form">In this verse: नमः-उक्तिम्</div>
+  <p class="word-meaning lang-en">utterance of homage, word of praise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कारोक्ती</p>
+  <div class="word-usage">
+    <div class="deva">ते नमउक्तिं विधेम।</div>
+    <div class="usage-iast">te namauktiṁ vidhema।</div>
+    <div class="usage-meaning lang-en">We shall offer thee words of homage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही तुला नमस्कारोक्ती अर्पण करू.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विधेम</span>
+    <span class="word-iast">vidhema</span>
+  </div>
+  <div><span class="word-grammar">verb (from वि-√धा &#x27;offer, ordain&#x27;), optative 1st pl.</span></div>
+  <div class="word-form">In this verse: विधेम</div>
+  <p class="word-meaning lang-en">may we offer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही अर्पण करू</p>
+  <div class="word-usage">
+    <div class="deva">देवाय पुष्पं विधेम।</div>
+    <div class="usage-iast">devāya puṣpaṁ vidhema।</div>
+    <div class="usage-meaning lang-en">May we offer a flower to God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपण देवाला फूल अर्पण करूया.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सु</span>
+    <span class="word-iast">su</span>
+  </div>
+  <div><span class="word-grammar">prefix / indeclinable (in compounds)</span></div>
+  <div class="word-form">In this verse: सु</div>
+  <p class="word-meaning lang-en">good, well, excellent; auspicious</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगला, उत्तम, शुभ</p>
+  <div class="word-usage">
+    <div class="deva">सु-कृतं कार्यं सर्वैः प्रशस्यते।</div>
+    <div class="usage-iast">su-kṛtaṁ kāryaṁ sarvaiḥ praśasyate।</div>
+    <div class="usage-meaning lang-en">A well-done deed is praised by all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगल्या प्रकारे केलेले कार्य सर्वांकडून प्रशंसित होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पथ्</span>
+    <span class="word-iast">pathā</span>
+  </div>
+  <div><span class="word-grammar">m./n. noun (stem पथिन्), instr. sg.</span></div>
+  <div class="word-form">In this verse: पथा</div>
+  <p class="word-meaning lang-en">by the path, by the way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मार्गाने, वाटेने</p>
+  <div class="word-usage">
+    <div class="deva">सः सु-पथा गृहम् अगच्छत्।</div>
+    <div class="usage-iast">saḥ su-pathā gṛham agacchat।</div>
+    <div class="usage-meaning lang-en">He went home by a good road.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो चांगल्या मार्गाने घरी गेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उक्ति</span>
+    <span class="word-iast">uktim</span>
+  </div>
+  <div><span class="word-grammar">f. noun, acc. sg.</span></div>
+  <div class="word-form">In this verse: उक्तिम्</div>
+  <p class="word-meaning lang-en">utterance, praise, speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उक्ति, स्तुति, वचन</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः स्तोत्र-उक्तिं पठति।</div>
+    <div class="usage-iast">bhaktaḥ stotra-uktiṁ paṭhati।</div>
+    <div class="usage-meaning lang-en">The devotee recites the utterance of praise.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त स्तुतीचे वचन पठण करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upanishad closes with the oldest prayer in its tradition — a Ṛgvedic verse to Agni. After eighteen mantras of philosophy, the seeker does not declare attainment; he asks to be led. Supathā — &#x27;by the good path&#x27;: the path is not claimed, it is requested. And the final verb is first-person plural optative, vidhema — &#x27;may we offer&#x27;: the journey that began with &#x27;all this is the Lord&#x27;s dwelling&#x27; ends in collective homage, the fullest utterance of praise. Knowledge, having done its work, bows.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद आपल्या परंपरेतील सर्वांत प्राचीन प्रार्थनेने संपते — अग्नीला ऋग्वैदिक श्लोक. अठरा मंत्रांच्या तत्त्वज्ञानानंतर साधक प्राप्ती जाहीर करत नाही; तो नेतृत्व मागतो. सुपथा — &#x27;चांगल्या मार्गाने&#x27;: मार्ग दावा केला जात नाही, मागितला जातो. आणि शेवटचे क्रियापद प्रथमपुरुषी बहुवचनी विध्यर्थी आहे, विधेम — &#x27;आम्ही अर्पण करू&#x27;: &#x27;हे सर्व ईशाचे निवासस्थान आहे&#x27; पासून सुरू झालेली यात्रा सामूहिक नमनात, स्तुतीच्या पूर्णतम उद्गारात संपते. ज्ञानाने आपले काम केल्यावर ते नतमस्तक होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swami Paramarthananda</div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Supathā&#x27; is the northern path — the devayāna, the road of no return — set against the dakṣiṇa-mārga of going and coming, of which the seeker declares himself nirviṇṇa, weary. He begs &#x27;again and again&#x27; (punaḥ punaḥ), for the longing for liberation does not tire. &#x27;Rāye&#x27; — for the enjoyment of the fruits of the dharma he has practised. Agni &#x27;knows all vayunāni&#x27; — every deed and every thought — so nothing need be hidden; the prayer is total honesty. &#x27;Juhurāṇam enaḥ&#x27; — remove the crooked, deceitful sin, the inner perversity that bends the journey. And since elaborate service is beyond him now, he offers what is always within reach: the most abundant namaskāra. The lesson: grace completes what effort cannot.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;सुपथा&#x27; म्हणजे उत्तरमार्ग — देवयान, परत न येणारा मार्ग — गमनागमनाच्या दक्षिणमार्गाच्या विरुद्ध, ज्याबद्दल साधक स्वतःला निर्विण्ण, कंटाळलेला म्हणतो. तो &#x27;पुनः पुन्हा&#x27; विनवतो, कारण मोक्षाची तळमळ थकत नाही. &#x27;राये&#x27; — त्याने अनुष्ठिलेल्या धर्माच्या फलभोगासाठी. अग्नी &#x27;सर्व वयुनानि जाणतो&#x27; — प्रत्येक कर्म व प्रत्येक विचार — म्हणून काहीही लपवायची गरज नाही; प्रार्थना ही संपूर्ण प्रामाणिकता आहे. &#x27;जुहुराणम् एनः&#x27; — कुटिल, वंचक पाप दूर कर, प्रवासाला वाकवणारी आतली विकृती. आणि आता विस्तृत सेवा त्याच्या आवाक्याबाहेर असल्यामुळे, तो नेहमी आवाक्यात असलेली गोष्ट अर्पण करतो: अत्यंत विपुल नमस्कार. धडा: प्रयत्न जे पूर्ण करू शकत नाही ते कृपा पूर्ण करते.</p></div></div><div class="commentary"><div class="src">Ānandagiri&#x27;s Ṭīkā</div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri parses the grammar with precision: naya is gamaya, the causative imperative — &#x27;cause us to go&#x27;; supathā is the instrumental of the means; the adjective su- is a deliberate exclusion (nivṛtti) of the southern path. Yuyodhi is the aorist imperative of √yu, &#x27;to separate&#x27; — hence Śaṅkara&#x27;s double gloss viyojaya, vināśaya: disjoin and destroy. Asmat is the ablative — &#x27;from us.&#x27; The abhiprāya is stated plainly: purified, we shall attain the desired. And &#x27;bhūyiṣṭhām nama-uktim&#x27; shows the economy of bhakti at the end: when full paricaryā is impossible, prostration alone suffices — devotion needs no apparatus.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी व्याकरण अचूकपणे उलगडतात: नय म्हणजे गमय, प्रयोजक आज्ञार्थ — &#x27;आम्हाला नेईव&#x27;; सुपथा हे साधनाची तृतीया आहे; सु- हे विशेषण दक्षिणमार्गाच्या निवृत्तीसाठी जाणीवपूर्वक आहे. युयोधि हे √यु (&#x27;वेगळे करणे&#x27;) धातूचे लुङ्-आज्ञार्थ रूप आहे — म्हणून शंकरांची दुहेरी व्याख्या वियोजय, विनाशय: वियोग कर व नाश कर. अस्मत् ही पंचमी आहे — &#x27;आमच्यापासून.&#x27; अभिप्राय स्पष्टपणे सांगितला आहे: विशुद्ध होऊन आम्ही इष्ट प्राप्त करू. आणि &#x27;भूयिष्ठाम् नमौक्तिम्&#x27; शेवटी भक्तीची काटकसर दाखवते: जेव्हा पूर्ण परिचर्या अशक्य असते, तेव्हा एकटा नमस्कार पुरेसा असतो — भक्तीला कोणत्याही साहित्याची गरज नसते.</p></div></div><div class="commentary"><div class="src">Swami Dayananda Saraswati</div><div class="lang-en"><div class="trans-label">English</div><p>Dayananda presents the final mantra as the devotee&#x27;s total surrender. Agni, who knows all &#x27;vayunāni&#x27; — every action and every thought — is the perfect guide, for nothing is hidden from the witness. &#x27;Lead us by the good path&#x27; asks not merely for heaven but for the path of dharma itself, walked to its highest end. The confession of &#x27;juhurāṇam enaḥ,&#x27; the crooked sin, is utter honesty before God: remove the deceit in me, and being purified I shall reach the goal. And the closing vicāra guards the entire teaching: knowledge and ritual cannot be combined in one vessel like two liquids; each has its appointed fruit — relative immortality through devatā-upāsanā, absolute freedom through ātma-jñāna. To confuse them is to lose both.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दयानंद अंतिम मंत्र भक्ताचे संपूर्ण समर्पण म्हणून मांडतात. अग्नी, जो सर्व &#x27;वयुनानि&#x27; — प्रत्येक कर्म व प्रत्येक विचार — जाणतो, तो परिपूर्ण मार्गदर्शक आहे, कारण साक्षीपासून काहीही लपलेले नाही. &#x27;आम्हाला सन्मार्गाने ने&#x27; हे फक्त स्वर्गासाठी नव्हे, तर धर्माच्या मार्गासाठीच आहे, त्याच्या सर्वोच्च अंतापर्यंत चाललेला. &#x27;जुहुराणम् एनः&#x27;, कुटिल पापाची कबुली ही देवासमोर संपूर्ण प्रामाणिकता आहे: माझ्यातील वंचना दूर कर, आणि विशुद्ध होऊन मी लक्ष्य गाठीन. आणि शेवटचा विचार संपूर्ण शिकवणीचे रक्षण करतो: ज्ञान व कर्म एका भांड्यात दोन द्रवांसारखे मिसळता येत नाहीत; प्रत्येकाचे नियत फळ आहे — देवतोपासनेने आपेक्षिक अमृतत्व, आत्मज्ञानाने परम मोक्ष. त्यांची गल्लत करणे म्हणजे दोन्ही गमावणे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo hears the whole Upanishad gather itself into this last prayer to Agni, the divine flame and leader (netā). &#x27;Supathā&#x27; — by the good, straight path — is the road of the earlier mantras: action without bondage, knowledge without denial. The enemy named is juhurāṇam enaḥ, crooked sin, the twist of ignorance that bends every straight impulse; the answer offered in return is not bargaining but namas — a hymn of surrender, &#x27;most abundantly&#x27;.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंदांना या शेवटच्या अग्नीप्रार्थनेत संपूर्ण उपनिषद एकवटलेले ऐकू येते — अग्नी म्हणजे दिव्य ज्वाला व नेता. &#x27;सुपथा&#x27; — सत्, सरळ मार्गाने — हा आधीच्या मंत्रांचाच मार्ग आहे: बंधनाशिवाय कर्म, नकाराशिवाय ज्ञान. येथे नाव घेतलेला शत्रू म्हणजे जुहुराणम् एनः, वाकडे पाप, प्रत्येक सरळ प्रेरणेला वाकवणारा अज्ञानाचा पीळ; त्याविरुद्ध दिलेली उत्तर म्हणजे सौदा नव्हे तर नमः — &#x27;अतिशय विपुल&#x27; असे समर्पणाचे स्तोत्र.</p></div></div>
+<div class="recnote"><b>Textual note.</b> Identical to Ṛgveda 1.189.1 (Agni Sūkta).</div>
+
+<div class="pagenav"><a href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 17</div></a><a class="next" href="index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya index</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Īśāvāsya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ईशावास्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'isha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
